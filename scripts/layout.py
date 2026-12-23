@@ -185,16 +185,39 @@ SUFFIXES = ("s", "es", "ed", "d", "ing", "ly", "al", "ally", "ness", "ity", "iti
             "able", "ability", "ibility", "ous", "ously")
 
 
+LOOKUPS = ROOT / "proofreading" / "dictionary.tsv"   # every answer the word list gave, so a build needs no word list
+_SEEN = None
+
+
 def in_dictionary(w):
-    """The system's word list, with the common endings."""
-    global _DICT
+    """The system's word list, with the common endings. Each answer is kept in proofreading/dictionary.tsv, which
+    is all a machine without the word list (the CI) has to go on."""
+    global _DICT, _SEEN
+    w = w.lower()
+    if _SEEN is None:
+        _SEEN = {}
+        if LOOKUPS.exists():
+            for line in LOOKUPS.read_text(encoding="utf-8").splitlines()[1:]:
+                k, v = line.split("\t")
+                _SEEN[k] = v == "yes"
+    if w in _SEEN:
+        return _SEEN[w]
+    words = Path("/usr/share/dict/words")
+    if not words.exists():
+        sys.exit(f"{w!r} is not in {LOOKUPS.name}, and there is no word list here: run the scripts on macOS and "
+                 "commit what they write")
     if _DICT is None:
-        _DICT = {x.strip().lower() for x in open("/usr/share/dict/words", encoding="utf-8")}
+        _DICT = {x.strip().lower() for x in open(words, encoding="utf-8")}
+    found = False
     for v in {w, w.replace("our", "or"), w.replace("ll", "l")}:      # British spellings
         if v in _DICT or any(v.endswith(x) and (v[:-len(x)] in _DICT or v[:-len(x)] + "e" in _DICT
                                                 or v[:-len(x)] + "y" in _DICT) for x in SUFFIXES):
-            return True
-    return False
+            found = True
+            break
+    _SEEN[w] = found
+    LOOKUPS.write_text("word\tin the word list\n" + "".join(f"{k}\t{'yes' if v else 'no'}\n" for k, v in sorted(_SEEN.items())),
+                       encoding="utf-8")
+    return found
 
 
 def join_lines(a, b, words):
