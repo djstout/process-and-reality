@@ -6941,7 +6941,7 @@ in the critical portions of its interstices the varied datum
 of physical experience is complex, and on the edge of a
 compatibility beyond that to be achieved by mere inor-
 ganic treatment. A novel conceptual prehension disturbs
-+ 6 Cf. Part. V.
+16 Cf. Part V.
 
 ---
 
@@ -7557,8 +7557,8 @@ experience of occasion M as themselves experiencing
 
 <!-- Page 191 -->
 
-sensa s,; and s, unified by some faint contrast between
-s, and s,. Occasion M responsively feels sensa s,; and sz
+sensa s₁ and s₂ unified by some faint contrast between
+s₁ and s₂. Occasion M responsively feels sensa s₁ and s₂
 as its own sensations. There is thus a transmission of
 sensation emotion from A, B, and C to M. If M had
 the wit of self-analysis, M would know that it felt its
@@ -7722,7 +7722,7 @@ experiences. Hume agrees with this conclusion suffi-
 ciently well so as to argue from it, when it suits his pur-
 pose. He writes: “I would fain ask those philosophers,
 who found so much of their reasonings on the distinction
-2 Cf) Part TH, Sectudx:
+2 Cf. Part III, Sect. IX.
 
 ---
 
@@ -7782,7 +7782,7 @@ to be due to a misapprehension of a complex situation;
 but we have direct knowledge of the relationship of our
 central intelligence to our bodily feelings. According to
 this interpretation, the human body is to be conceived as
-a complex ‘amplifier—to use the language of the tech-
+a complex ‘amplifier’—to use the language of the tech-
 nology of electromagnetism. The various actual entities,
 which compose the body, are so coordinated that the
 experiences of any part of the body are transmitted to
@@ -7878,7 +7878,7 @@ tones. Perception, in this sense of the term, will be
 called ‘perception in the mode of causal efficacity.’
 Memory is an example of perception in this mode. For
 memory is perception relating to the data from some
-historic route of ultimate per cipient subjects M,, Mo, Ms,
+historic route of ultimate percipient subjects M₁, M₂, M₃,
 etc., leading up to M which is the memorizing percipient.
 SECTION VII
 It is evident that ‘perception in the mode of causal
@@ -8382,7 +8382,7 @@ coherent cosmology based upon the notions of ‘system,’
 Descartes’ sense), ‘stubborn fact,’ ‘individual unity of
 experience,’ ‘feeling,’ ‘time as perpetual perishing,’ ‘en-
 durance as re-creation,’ ‘purpose,’ ‘universals as forms of
-definiteness,’ ‘particulars—i. e. rés verae—as ultimate
+definiteness,’ particulars-i. e. rēs verae-as ultimate
 agents of stubborn fact.’
 Every one of these notions is explicitly formulated
 either by Descartes or by Locke. Also no one can be
@@ -8557,7 +8557,7 @@ of union being regarded as the chief part of the complex
 
 idea, gives entrance to whatever quality afterwards
 occurs, and is equally comprehended by it, as are the
-others, which first presented themselves....” *
+others, which first presented themselves.... \" 7
 In this last quotation, the phrase ‘principle of union’
 is ambiguous as between ‘manner’ and ‘efficacious’ reason.
 In either sense, it is inconsistent with the phrase ‘nothing
@@ -8608,7 +8608,7 @@ point is the difference between various grades of generic
 abstraction, for example, scarlet, red, colour, sense-datum,
 manner of connectedness of diverse sense-data. The other
 point is the contrast between ‘simplicity’ and ‘com-
-plexity. We may doubt whether ‘simplicity’ is ever
+plexity.’ We may doubt whether ‘simplicity’ is ever
 more than a relative term, having regard to some definite
 procedure of analysis. I hold this to be the case; and by
 reason of this opinion find yet another reason for dis-
@@ -8759,7 +8759,7 @@ this by an empirical survey. But the proposition itself
 employs—covertly, so far as language is concerned—the
 notion of ‘repetition,’ which itself is not an ‘impression.’
 Again, later he finds ‘necessary connection’: he discards
-® This doctrine of ‘force and vivacity’ is withdrawn in the last sentence
+9 This doctrine of ‘force and vivacity’ is withdrawn in the last sentence
 of Hume’s Appendix to the Treatise. But the argument in the Treatise
 is substantially built upon it. In the light of the retraction the whole
 ‘sensationalist’ doctrine requires reconsideration. The withdrawal can-
@@ -8820,7 +8820,7 @@ produces none but coexistent impressions, produces none
 that can give us the idea of time; and, consequently, that
 idea must be derived from a succession of changeable
 objects, and time in its first appearance can never be
-severed from such a succession.” * ° Whereas Descartes
+severed from such a succession. \" 10 Whereas Descartes
 writes: “... for this (i. e. ‘the nature of time or of the
 duration of things’) is of such a kind that its parts do not
 depend one upon the other, and never co-exist; and from
@@ -8891,7 +8891,7 @@ presupposition, the relations between individual sub-
 stances constitute metaphysical nuisances: there is no
 place for them. Accordingly—in defiance of the most
 obvious deliverance of our intuitive ‘prejudices’—every
-*? Cf. Science and the Modern World, Ch. III.
+12 Cf. Science and the Modern World, Ch. III.
 
 ---
 
@@ -8951,7 +8951,7 @@ mental principle with the philosophy of organism. In
 an earlier section (II, XXIII, 1) Locke expresses more
 vaguely the same doctrine, though in this context he
 immediately waters it down into an unexplained notion
-of ‘going constantly together’: “The mind, being,.
+of ‘going constantly together’: “The mind, being,...
 furnished with a great number of the simple ideas con-
 veyed in by the senses, as they are found in exterior
 things,... takes notice, also, that a certain number of
@@ -9183,7 +9183,7 @@ edge of the external world arises by the mediation of
 private sensations. If we allow the term ‘animal faith’
 to describe a kind of perception which has been neglected
 by the philosophic tradition, then practically the whole
-of Santayana’s discussion * ° is in accord with the organic
+of Santayana’s discussion 19 is in accord with the organic
 philosophy.
 The divergence from, and the analogy to, Santayana’s
 doctrine can be understood by quoting two sentences:
@@ -9200,8 +9200,8 @@ include, first, intuitions themselves, or instances of con-
 sciousness, like pains and pleasures and all remembered
 experiences and mental discourse; and second, physical
 things and events, having a transcendent relation to the
-data of intuition which, in belief, may be used as signs ©
-for Then: Noy
+data of intuition which, in belief, may be used as signs
+for them;...
 It may be remarked in passing that this quotation
 illustrates Santayana’s admirable clarity of thought, a
 characteristic which he shares with the men of genius of
@@ -9353,7 +9353,7 @@ with the physical consideration of the mind, or trouble
 myself to examine wherein its essence consists,... It
 shall suffice to my present purpose, to consider the dis-
 cerning faculties of a man as they are employed about
-the objects which they have to do with;...” * The
+the objects which they have to do with;... \" 1 The
 enduring importance of Locke’s work comes from the
 candour, clarity, and adequacy with which he stated the
 evidence, uninfluenced by the bias of metaphysical the-
@@ -9441,7 +9441,7 @@ the relational element in qualities is illustrated in the
 following passage: “Besides, there is scarce any partic-
 ular thing existing, which, in some of its simple ideas,
 does not communicate with a greater, and in others
-with a less, number of particular beings:...” * Locke
+with a less, number of particular beings:... \" 2 Locke
 here expresses the notion of an identity between two
 simple ideas in the form of a ‘communication’ between
 the particular existents which possess that common
@@ -9494,7 +9494,7 @@ in terms of the composite constitutions of the individual
 occasions. Every proposition is entertained in the con-
 stitution of some one actual entity, or severally in the
 constitutions of many actual entities. This is only
-* OFTE EBV
+3 Cf. II, XIV, 1.
 
 ---
 
@@ -9578,7 +9578,7 @@ incompatibilities relegate various elements in the con-
 stitutions of felt objects to the intensive zero, which is
 termed ‘irrelevance.’ The preceding phases enter into
 their successors with additions which eliminate the inde-
-* Dr. H. M. Sheffer has pointed out the fundamental logical im-
+4 Dr. H. M. Sheffer has pointed out the fundamental logical im-
 portance of the notion of ‘incompatibility’; cf. Trans. Amer. Math.
 Soc., Vol. XIV, pp. 481-488; and Introduction to Vol. I of Principia
 Mathematica (2nd edition).
@@ -9697,7 +9697,7 @@ been quoted. Descartes’ argument, from the very fact
 of thinking, assumes that this freely determined opera-
 tion is thereby constitutive of an occasion in the endur-
 ance of an actual entity. He writes (Meditation II):
-“T am, I exist, is necessarily true each time that I pro-
+“I am, I exist, is necessarily true each time that I pro-
 nounce it, or that I mentally conceive it.” Descartes in
 his own philosophy conceives the thinker as creating the
 occasional thought. The philosophy of organism inverts
@@ -9822,7 +9822,7 @@ from Kant. The doctrine gives each actual entity two
 worlds, one world of mere appearance, and the other
 world compact of ultimate substantial fact. On this
 point, as to the absence of ‘objective content’ in the
-datum for experience, Santayana” seems to agree with
+datum for experience, Santayana 5 seems to agree with
 Hume and Kant. But if his introduction of ‘animal
 faith’ is to be taken as a re-examination of the datum
 under the influence of the sceptical conclusion from
@@ -9857,7 +9857,7 @@ sets of beliefs, one based on the critical examination of
 our sources of knowledge, and the other on the critical
 examination of beliefs involved in ‘practice,’ reaches the
 high watermark of anti-rationalism in philosophy; for
-‘explanation’ is the analysis of coordination,
+‘explanation’ is the analysis of coordination.
 SECTION V
 The process whereby an actual entity, starting from
 its objective content, attains its individual satisfaction,
@@ -9988,7 +9988,7 @@ and thus takes the place of ‘satisfaction’ in the process
 as analysed in the philosophy of organism. In Kant’s
 phraseology at the beginning of the Critique of Pure
 Reason, this ‘apparent’ objective content is referred to
-as ‘objects. He also accepts Hume’s sensationalist
+as ‘objects.’ He also accepts Hume’s sensationalist
 account of the datum. Kant places this sentence at the
 commencement of the Critique: “Objects therefore are
 given to us through our sensibility. Sensibility alone
@@ -10006,7 +10006,7 @@ and a certain form according to which it is arranged,
 derived from the internal source of pure intuition and
 pure thought, first brought into action by the former,
 and then producing concepts.” * Also: “Thoughts with-
-8 “Vermittelst der Sinnlickkert also werden uns Gegenstiinde gegeben,
+8 “Vermittelst der Sinnlickkert also werden uns Gegenstände gegeben,
 und sie allein liefert uns Anschanungen; durch den Verstand aber wer-
 den sie gedacht, und von ihm entspringen Begriffe.” Translation in
 the text is Max Miiller’s.
@@ -10224,7 +10224,7 @@ through Descartes. In this doctrine Descartes undoubt-
 edly made the greatest philosophical discovery since the
 age of Plato and Aristotle. For his doctrine directly tra-
 versed the notion that the proposition, ‘This stone is
-grey, expresses a primary form of known fact from
+grey,’ expresses a primary form of known fact from
 which metaphysics can start its generalizations. If we
 are to go back to the subjective enjoyment of experience,
 the type of primary starting point is ‘my perception of
@@ -10248,7 +10248,7 @@ to the consistent exponent of the method—looked for a
 
 universal quality to function as qualifying the mind, by
 way of explanation of its perceptive enjoyment. Now
-if we scan ‘ay perception of this stone as grey’ in order
+if we scan ‘my perception of this stone as grey’ in order
 to find a universal, the only available candidate is ‘grey-
 ness.’ Accordingly for Hume, ‘greyness,’ functioning as
 a sensation qualifying the mind, is a fundamental type
@@ -10268,7 +10268,7 @@ which had lost all claim to validity, if the Cartesian dis-
 covery be accepted. He is then content with ‘sensation
 of greyness,’ which is just as much a particular as the
 original stone-image. He is aware of ‘this sensation of
-greyness. What he has done is to assert arbitrarily the
+greyness.’ What he has done is to assert arbitrarily the
 ‘subjectivist’ and ‘sensationalist’ principles as applying
 to the datum for experience: the notion ‘this sensation
 of greyness’ has no reference to any other actual entity.
@@ -10610,7 +10610,7 @@ in itself the promise of its successor, and each succeeding
 stage carries in itself the antecedent out of which it arose.
 For example the complexity of the datum carries in itself
 the transition from the conformal feelings to supplemen-
-tary feelings in which contrasts, latent’ in the datum,
+tary feelings in which contrasts, latent in the datum,
 achieve real unity between the components. Thus com-
 ponents in the datum, which qua dative, are diverse,
 become united in specific realized contrast. As elements
@@ -10738,7 +10738,7 @@ is bluff, combined with the fraudulent insertion of ‘prob-
 ability’ into a conclusion which demands ‘blank igno-
 rance.’
 The difficulties of all schools of modern philosophy lie
-in the fact that, having accepted the subjectivist. princi-
+in the fact that, having accepted the subjectivist princi-
 ple, they continue to use philosophical categories derived
 from another point of view. These categories are not
 wrong, but they deal with abstractions unsuitable for
@@ -10771,7 +10771,7 @@ vere and the solidarity of rés vere. The solidarity is
 itself the efficiency of the macroscopic res vera, embody-
 ing the principle of unbounded permanence acquiring
 novelty through flux. The multiplicity is composed of
-microscopic rés vere, each embodying the principle of
+microscopic rēs verœ, each embodying the principle of
 bounded flux acquiring ‘everlasting’ permanence. On
 one side, the one becomes many; and on the other side,
 the many become one. But what becomes is always a
@@ -10992,7 +10992,7 @@ a bit ‘unknown,’ and among them there is usually to be
 found the efficacity of the eyes. If Hume had stopped to
 investigate the alternative causes for the occurrence of
 visual sensations—for example, eye-sight, or excessive
-consumption of aleohol—he might have hesitated in his
+consumption of alcohol—he might have hesitated in his
 1 Cf. Book I, Part I, Sects. II and VI (italics mine).
 
 ---
@@ -11227,7 +11227,7 @@ of the travel of a spasm of excitement along nerves to
 some nodal centre, and of the return spasm of contrac-
 tion back to the eyelids. The correct technical phrase-
 ology would not alter the fact that the explanation
-does not involve any appeal to presentational’ immediacy
+does not involve any appeal to presentational immediacy
 either for actual occasions resident in the nerves, or for
 the man. At the most there is a tacit supposition as to
 what a physiologist, who in fact was not there, might
@@ -11752,7 +11752,7 @@ ing the words correlated to them. This failure to invert
 our ideas arises from the most useful aspect of symbolism.
 In general the symbols are more handy elements in our
 experience than are the meanings. We can say the word
-‘forest? whenever we like; but only under certain condi-
+‘forest’ whenever we like; but only under certain condi-
 tions can we directly experience an existent forest. To
 procure such an experience usually involves a problem
 of transportation only possible on our holidays. Also it
@@ -11895,7 +11895,7 @@ unity of the final satisfaction of feeling. The ‘objective
 lure’ is that discrimination among eternal objects intro-
 duced into the universe by the real internal constitutions
 of the actual occasions forming the datum of the con-
-crescence under review. ‘This discrimination also in-
+crescence under review. This discrimination also in-
 
 ---
 
@@ -11958,7 +11958,7 @@ set of eternal objects involved are called the ‘predicates
 of the proposition.’ The predicates define a potentiality
 of relatedness for the subjects. The predicates form
 one complex eternal object: this is ‘the complex predi-
-cate. The ‘singular’ proposition is the potentiality of
+cate.’ The ‘singular’ proposition is the potentiality of
 this complex predicate finding realization in the nexus of
 reactions between the logical subjects, with assigned
 stations in the pattern for the various logical subjects.
@@ -12410,7 +12410,7 @@ essences of diverse actual entities. The judgment is a
 decision of feeling, the proposition is what is felt; but it
 is only part of the datum felt.
 But, since each actual world is relative to standpoint,
-{ Cli Part Te Ch. Vii
+* Cf. Part III, Ch. VI.
 
 ---
 
@@ -12720,7 +12720,7 @@ which seem to be most obviously metaphysical are the
 arithmetical theorems. I will therefore illustrate the
 justification both for the belief, and for the residual
 scepticism, by an examination of one of the simplest
-of such theorems: One and one make two.”
+of such theorems: One and one make two. 2
 Certainly, this proposition, construed in the sense ‘one
 entity and another entity make two entities,’ seems to
 be properly metaphysical without any shadow of limi-
@@ -12863,7 +12863,7 @@ pened during that May and June; so that although the
 estimate as to error in punctuality was justified by the
 evidence consciously before us, it did not in fact allow
 for the considerable derangement of the traffic in some
-states in the Union.” The point of this illustration from
+states in the Union. 4 The point of this illustration from
 railway trains is that there is a conformity to matter of
 fact which these judgments exhibit, even if the events
 concerned have not happened, or will not happen.
@@ -13272,7 +13272,7 @@ vague estimates of ‘more or less’ in a numerical sense.
 
 We have an unprecise intuition of the statistical basis
 of the sort of way in which things happen.
-Nore—By far the best discussion of the philosophical theory of
+Note.—By far the best discussion of the philosophical theory of
 probability is to be found in Mr. J. Maynard Keynes’ book, A Treatise
 on Probability. This treatise must long remain the standard work on
 the subject. My conclusions in this chapter do not seem to me to
@@ -13369,7 +13369,7 @@ repulsion.
 CHAPTER X
 PROCESS
 SECTION I
-Tat ‘all things flow’ is the first vague generalization
+That ‘all things flow’ is the first vague generalization
 which the unsystematized, barely analysed, intuition of
 men has produced. It is the theme of some of the best
 Hebrew poetry in the Psalms; it appears as one of the
@@ -13678,7 +13678,7 @@ ciple can be expressed by the statement that the notion
 of ‘passing on’ is more fundamental than that of a private
 individual fact. In the abstract language here adopted
 for metaphysical statement, ‘passing on’ becomes ‘crea-
-tivity, in the dictionary sense of the verb creare, ‘to
+tivity,’ in the dictionary sense of the verb creare, ‘to
 bring forth, beget, produce.’ Thus, according to the third
 principle, no entity can be divorced from the notion of
 creativity. An entity is at least a particular form
@@ -13737,7 +13737,7 @@ requires an influx of conceptual feelings and their integra-
 tion with the pure physical feelings.
 But ‘blindness’ of the process, so far, retains an inde-
 termination. There must be either a determinate nega-
-* Ch ET KMPicd:
+1 Cf. II, XXI, 1.
 
 ---
 
@@ -13832,7 +13832,7 @@ process. It really experiences a future which must be
 actual, although the completed actualities of that future
 are undetermined. In this sense, each actual occasion
 experiences its own objective immortality.
-Norn. The function here ascribed to an ‘object’ is in general agree-
+Note. The function here ascribed to an ‘object’ is in general agree-
 ment with a paragraph (p. 249, 2d edition) in Professor Kemp Smith’s
 Commentary on Kant’s Critique, where he is considering Kant’s ‘Objec-
 tive Deduction’ as in the first edition of the Critique: “When we
@@ -14077,7 +14077,7 @@ entity considered as analysable in respect to its existence
 
 <!-- Page 350 -->
 
-‘objective.’ It is the actual entity as a definite, deter-
+‘objectivè.’ It is the actual entity as a definite, deter-
 minate, settled fact, stubborn and with unavoidable con-
 sequences. The actual entity as described by the mor-
 phology of its satisfaction is the actual entity ‘spatialized,’
@@ -15121,7 +15121,7 @@ Sect. IT).
 CHAPTER II
 THE PRIMARY FEELINGS
 SECTION I
-A ‘SIMPLE physical feeling’ entertained in one subject
+A ‘simple physical feeling’ entertained in one subject
 is a feeling for which the initial datum is another single
 actual entity, and the objective datum is another feeling
 entertained by the latter actual entity.
@@ -15612,7 +15612,7 @@ from propositions as one element in the objective datum.
 CHAPTER III
 THE TRANSMISSION OF FEELINGS
 SECTION I
-AccorDING to the ontological principle there is nothing
+According to the ontological principle there is nothing
 which floats into the world from nowhere. Everything
 in the actual world is referable to some actual entity.
 It is either transmitted from an actual entity in the past,
@@ -16255,7 +16255,7 @@ intensity in its subjective form. This is ‘adversion.’
 But if in the conceptual feelings there is valuation
 downward, then the physical feelings are (in the later
 concrescence) either eliminated, or are transmitted to it
-with attenuated intensity. This is ‘aversion. Thus
+with attenuated intensity. This is ‘aversion.’ Thus
 ‘adversion’ and ‘aversion’ are types of ‘decision.’
 Thus the conceptual feeling with its valuation has pri-
 marily the character of purpose, since it is the agent
@@ -16366,7 +16366,7 @@ belong to the mode of ‘presentational immediacy.’
 CHAPTER IV
 PROPOSITIONS AND FEELINGS
 SECTION I
-THe nature of consciousness has not yet been ade-
+The nature of consciousness has not yet been ade-
 quately analysed. The initial basic feelings, physical and
 conceptual, have been mentioned, and so also has the
 final synthesis into the affirmation-negation contrast.
@@ -16497,8 +16497,8 @@ the logical subjects are reduced to the status of food for
 a possibility. Their real rôle in actuality is abstracted
 from; they are no longer factors in fact, except for the
 purpose of their physical indication. Each logical subject
-becomes a bare ‘it’? among actualities, with its assigned
-hypothetical relevance to the predicate.’
+becomes a bare ‘it’ among actualities, with its assigned
+hypothetical relevance to the predicate. 2
 It is evident that the datum of the conceptual feeling
 reappears as the predicate in the proposition which is
 the datum of the integral, propositional feeling. In this
@@ -16817,7 +16817,7 @@ imagination, in the sense that there is only one physical
 basis for the whole origination, namely, that physical
 feeling which is both the ‘indicative’ feeling, and the
 ‘physical recognition.’ The imagination is tied to one
-ultimate fact,
+ultimate fact.
 SECTION V
 Imaginative feelings belong to the general case when
 the indicative feeling and the physical recognition differ.
@@ -17270,7 +17270,7 @@ and compatible with, the pattern in the nexus as objecti-
 fied: the nexus, in its own ‘formal’ existence, may, or
 may not, in fact exemplify both the pattern and the
 predicate. In this species of comparative feeling there is
-therefore contrast between pattern and _ predicate,
+therefore contrast between pattern and predicate,
 without incompatibility.
 In intuitive judgments, as has been stated, the com-
 parative feeling is the integration of the physical feeling
@@ -17885,8 +17885,8 @@ the component feelings of actual entities. In a proposi-
 tional feeling there is the ‘hold up’—or, in its original
 sense, the epoch—of the valuation of the predicative pat-
 tern in its relevance to the definite logical subjects which
-are otherwise felt as definite elements in experience,
-* Cf. my Religion in the Making, Ch. III.
+are otherwise felt as definite elements in experience.
+1 Cf. my Religion in the Making, Ch. III.
 
 ---
 
@@ -18300,7 +18300,7 @@ the view taken in by my two earlier investigations of the
 
 <!-- Page 454 -->
 
-subject.’ This defect of starting point revenged itself in
+. 1 This defect of starting point revenged itself in
 the fact that the ‘method of extensive abstraction’ devel-
 oped in those works was unable to define a ‘point,’ with-
 out the intervention of the theory of ‘duration.’ Thus
@@ -18337,7 +18337,7 @@ between these sub-regions involves the status of inter-
 * Cf. The Principles of Natural Knowledge, 1919, and The Concept of
 Nature, 1920, Cambridge University Press, England.
 2 Cf. Professor de Lajuna’s three articles in the Journal of Philosophy,
-Heciepaineh and Scientific Method, Vol. XIX, 1922, especially the third
+Psychology, and Scientific Method, Vol. XIX, 1922, especially the third
 article.
 
 ---
@@ -18892,7 +18892,7 @@ Definition 11. An abstractive set a is said to ‘cover’ an
 <!-- Page 469 -->
 
 abstractive set 8, when every member of the set a includes
-some members of the set 8.
+some members of the set β.
 It is to be noticed that each abstractive set is to be
 conceived with its members in serial order, determined
 by the relation of inclusion. The series starts with a
@@ -18911,10 +18911,10 @@ those which, if they commence anywhere, continue
 throughout the remainder of the infinite series.
 Definition 12. Two abstractive sets are said to be
 ‘equivalent’ when each set covers the other.
-Thus if q and 8 be the two equivalent abstractive sets,
+Thus if α and β be the two equivalent abstractive sets,
 and A, be any member of a, there is some member of 8,
 B, say, which is included in A,, also there is some mem-
-ber of a, Az say, which is included in B,; also there is
+ber of α, A₂ say, which is included in B,; also there is
 some member of 8, B, say, which is included in A », and
 so on indefinitely. Two equivalent abstractive sets are
 equivalent in respect to their convergence. But, in so
@@ -19104,7 +19104,7 @@ nition 23, consists of an infinite number of points,
 CHAPTER III
 FLAT LOCI
 SECTION I
-Mopern physical science, with its dependence on the
+Modern physical science, with its dependence on the
 exact notions of mathematics, began with the foundation
 of Greek Geometry. The first definition of Euclid’s
 Elements runs,
@@ -19140,7 +19140,7 @@ to postulate certain ultimate physical things of a very
 peculiar character. Plato himself appears to have had
 some suspicion of this confusion when (cf. Heath, loc.
 cit.) he ‘objected to recognizing points as a separate
-class of things at all. He ought to have gone further,
+class of things at all.’ He ought to have gone further,
 and have made the same objection to all the geo-
 metrical entities, namely, points, lines, and surfaces.
 He wanted ‘forms,’ and he obtained new physical en-
@@ -19166,7 +19166,7 @@ times, been defined as the shortest distance between two
 points. In the classic geometry, the converse procedure
 was adopted, and measurement presupposed straight
 lines. But, with the modern definition, the notion of the
-‘shortest distance’ in its turn requires explanation.’ This
+‘shortest distance’ in its turn requires explanation. 1 This
 notion is practically defined to mean the line which is
 the route of certain physical occurrences.
 In this section it will be shown that the gap in the old
@@ -19317,9 +19317,9 @@ is given.
 Proof. The two abstractive sets are either equivalent
 to the same ovate abstractive set, or to different ovate
 abstractive sets. In the former alternative, the required
-conclusion is obvious. In the latter alternative, let u
+conclusion is obvious. In the latter alternative, let μ
 and v be the two different ovate abstractive sets. Each
-of these sets, 4 and v, satisfies the twofold condition. We
+of these sets, μ and ν, satisfies the twofold condition. We
 have to prove that they are equivalent to each other. Let
 M and N be any regions belonging to p and y respectively.
 Then since the convergent portions of the abstractive sets
@@ -19330,7 +19330,7 @@ and N have only one intersect, and all the points in ques-
 tion must be situated in it. Also this intersect is oval.
 Hence, by selecting such intersects, a third abstractive
 set can be found which satisfies the twofold condition
-and is covered both by u and by y. But since y and y are
+and is covered both by μ and by ν. But since μ and ν are
 prime in reference to this condition, they are both of them
 equivalent to this third abstractive class. Hence they
 are equivalent to each other. Q. E. D.
@@ -19430,7 +19430,7 @@ point contact. The species seems to have what the
 
 <!-- Page 482 -->
 
-Greeks meant by their term ‘even’ ({ ooc). On either
+Greeks meant by their term ‘even’ (ἴσος). On either
 side of such a locus, there is the interior of one oval and
 the exterior of another oval, so that the locus is ‘even’
 in respect to the contrasted notions of ‘concavity’ and
@@ -19600,7 +19600,7 @@ science, and in cosmology,
 CHAPTER IV
 STRAINS
 SECTION I
-THERE is nothing in the real world which is merely an
+There is nothing in the real world which is merely an
 inert fact. Every reality is there for feeling: it pro-
 motes feeling; and it is felt. Also there is nothing which
 belongs merely to the privacy of feeling of one individual
@@ -19896,7 +19896,7 @@ ments in the various feelings of the various actualities of
 the bodily nexus are transmuted into a feeling ascribed
 to the bodily nexus as one entity. In the second type,
 the transmutation is more elaborate and shifts the nexus
-concerned from the antecedent bodily nexus (ie. the
+concerned from the antecedent bodily nexus (i. e. the
 ‘seat’) to the contemporary focal nexus.
 Both these types of feeling are the outcome of a com-
 plex process of massive simplification which is charac-
@@ -20967,16 +20967,16 @@ follows from the definition of a plane that a line l and a
 point P, not incident in 1, are coplanar.
 The distinction between the three geometrical theories
 can now be explained by the aid of such a triplet, a point
-P, a line l not passing through P, and the plane x in which
+P, a line l not passing through P, and the plane π in which
 P and l are both incident. Consider all the lines through
 P and incident in the plane x. Then in the Elliptic Geo-
-metrical Theory, all these lines intersect the line /; in the
+metrical Theory, all these lines intersect the line l; in the
 Euclidean Geometrical Theory, all these lines intersect
 the line J, with the exception of one and only one line—
 the unique parallel to 1 through P; in the Hyperbolic
 Geometrical Theory the lines through P in the plane
 are divisible into two classes, one class consisting of the
-lines intersecting /, the other class consisting of the lines
+lines intersecting l, the other class consisting of the lines
 not intersecting J, and each class with an infinite number
 of members. Then it has been shown by Cayley and von
 Staudt * that the congruence of segments and the numeri-
@@ -20996,7 +20996,7 @@ tions in a systematic pattern of straight lines, which
 includes both of them.
 The definition of this analogy is the definition of con-
 1 Cf. Cayley’s Sixth Memoir On Quantics, Trans. R. S. 1859; Von
-Staudt’s Geometrie der Lage, 1847; and Beitrage zur Geometre
+Staudt’s Geometrie der Lage, 1847; and Beiträge zur Geometrie
 der Lage, 1856.
 
 ---
@@ -21089,7 +21089,7 @@ Cambridge, 1922.
 <!-- Page 522 -->
 
 constitutes the primary real potentiality conditioning
-concrescence. * In this doctrine, the organic philosophy
+concrescence. 3 In this doctrine, the organic philosophy
 is very near to the philosophy of Descartes.
 The whole argument can be summarized thus:
 (i) Actual occasions are immovable, so that the doc-
@@ -21113,7 +21113,7 @@ immediacy solely depends upon the ‘withness’ of the
 ‘body,’ and only exhibits the external contemporary
 world in respect to its systematic geometrical relationship
 to the ‘body.’
-° This theory of the derivation of the basie uniformity requisite for
+3 This theory of the derivation of the basie uniformity requisite for
 congruence, and thence for measurement should be compared with that
 of two deeply interesting articles: (i) “The Theory of Relativity and
 The First Principles of Science,” and (ii) “The Macroscopic Atomic
@@ -21123,7 +21123,7 @@ to my cosmological outlook. Nor does this notion seem necessary if
 my doctrine of ‘microscopic atomic occasions’ be accepted. But Pro-
 fessor Northrop’s theory does seem to be the only alternative if this
 doctrine be abandoned. I regret that the articles did not come under
-my notice till this work had been finally revised for publication,
+my notice till this work had been finally revised for publication.
 
 ---
 
@@ -21610,7 +21610,7 @@ substance, and actuality. And the object of desire and
 the object of thought are the same. For the apparent
 good is the object of appetite, and the real good is the
 primary object of rational desire. But desire is conse-
-* Cf. Metaphysics 1072, trans. by Professor W. D. Ross. My atten-
+1 Cf. Metaphysics 1072, trans. by Professor W. D. Ross. My atten-
 tion was called to the appositeness of this particular quotation by
 Mr. F. J. Carson.
 

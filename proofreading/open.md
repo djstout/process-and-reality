@@ -39,80 +39,6 @@ Each is decided on the scan and recorded in scripts/settled.py as (PDF page, bas
 | 75:8 | 61 | `. SympBonic REFERENCE ⏎ Two` | `. SYMBOLIC REFERENCE ⏎ I . Two` | `. Symsoric REFERENCE ⏎ Two` 2, `. SympBonic REFERENCE ⏎ Two` 1, `. SYMBOLIC REFERENCE ⏎ I . Two` 1, `. Symporic RererENCE ⏎ Two` 1 |
 | 76:1 | 62 | `Sampling . ⏎` | `Sampling : ⏎` | `Sampling . ⏎` 4, `Sampling , ⏎` 3, `Sampling : ⏎` 1 |
 | 76:19 | 62 | `in Microscopie Origina - ⏎` | `in Microscopic Origina - ⏎` | `in Microscopic Origina - ⏎` 4, `in Microscopie Origina - ⏎` 3, `in Microscopic Origina ¬ ⏎` 1 |
-| 175:36 | 161 | `⏎ + 6 Cf . Part . V . ⏎` | `⏎ 1 ° Cf . Part V . ⏎` | `⏎ + 6 Cf . Part . V . ⏎` 1, `⏎ 1 ° Cf . Part V . ⏎` 1, `⏎ n O PPart Ve ⏎` 1, `⏎ 16 Cf , Part V . Wien aaa ⏎` 1 |
-| 178:8 | 164 | `direct . awareness of` | `direct awareness of` | `direct awareness of` 4, `direct . awareness of` 3, `direct awareness _ of` 1 |
-| 184:3 | 170 | `width . ' ' Triviality` | `width ? " Triviality` | `width . ' Triviality` 3, `width . Triviality` 2, `width . ' ' Triviality` 1, `width ? " Triviality` 1 |
-| 185:22 | 171 | `. Thus` | `. Thus` | `. ' Thus` 5, `. Thus` 3 |
-| 187:3 | 173 | `s ' Transcendental` | `s " Transcendental` | `s ' Transcendental` 5, `s " Transcendental` 3 |
-| 191:0 | 177 | `sensa s , and s . unified` | `sensa s1 and s2 unified` | `sensa s , ; and s , unified` 2, `sensa s , and s , unified` 2, `sensa s , and s . unified` 1, `sensa s1 and s2 unified` 1 |
-| 191:1 | 177 | `⏎ s , and s , . Occasion M responsively feels` | `⏎ s1 and s2 . OccasionMresponsively feels` | `⏎ s , and s , . Occasion M responsively feels` 2, `⏎ s1 and s2 . OccasionMresponsively feels` 1, `⏎ si and s ə } Occasion M responsively feels` 1, `⏎ 8 , and s , . Occasion M responsively feels` 1 |
-| 191:1 | 177 | `sensa s , ; and sz ⏎` | `sensa s1 and s2 ⏎` | `sensa s , ; and sz ⏎` 1, `sensa s1 and s2 ⏎` 1, `sensa si and s ə ⏎` 1, `sensa s , and s , ⏎` 1 |
-| 194:37 | 180 | `⏎ 2 Cf ) Part TH , Sectudx : ⏎` | `⏎ = Cf . Part III , Sect . IX . ⏎` | `⏎ 2 Cf ) Part TH , Sectudx : ⏎` 1, `⏎ = Cf . Part III , Sect . IX . ⏎` 1, `⏎ * Cf . Part III , Sect . IX . ⏎` 1, `⏎ * € f ) Part III , Sect . IX . ⏎` 1 |
-| 196:11 | 182 | `amplifier - to` | `amplifier ' - to` | `amplifier - to` 3, `amplifier ' - to` 2, `amplifier ' - - to` 2, `amplifier - - to` 1 |
-| 198:22 | 184 | `ultimate per cipient subjects M , , Mo , Ms ,` | `ultimate percipient subjects M1 , Mz , M3 ,` | `ultimate per cipient subjects M , , Mo , Ms ,` 1, `ultimate percipient subjects M1 , Mz , M3 ,` 1, `ultimate percipient subjects M , , Mz , Ms ,` 1, `ultimate percipient subjects M1 , Ms , Ms ,` 1 |
-| 199:37 | 185 | `, Macmillan , 1924 . ⏎` | `, Maemillan , 1924 . ⏎` | `, Macmillan , 1924 . ⏎` 3, `, Macmillan , 1924 , ⏎` 3, `, Maemillan , 1924 . ⏎` 1, `, Macmillan , 19247 of . Sf Kent ⏎` 1 |
-| 200:20 | 186 | `, ' which` | `, which` | `, ' which` 5, `, which` 3 |
-| 205:35 | 191 | `⏎ * Cf` | `⏎ • Cf` | `⏎ * Cf` 2, `⏎ ° Cf` 2, `⏎ • Cf` 1, `⏎ e Cf` 1 |
-| 210:9 | 196 | `, nexūs .` | `, nexūs .` | `, nexus .` 5, `, nexūs .` 3 |
-| 210:16 | 196 | `, ' ' particulars - i . e . rés verae - as ultimate` | `, ' particulars - i . e . rēs veraeas ultimate` | `, ' ' particulars - i . e . rés verae - as ultimate` 2, `, ' particulars - i . e . rēs veraeas ultimate` 1, `, ' particulars - i . e . rés verae - as ultimate` 1, `, Ppaxtioubars - - i e . rés verae - as ultimate` 1 |
-| 215:2 | 201 | `. . " ' ⏎` | `. • ⏎` | `. . " * ⏎` 2, `. . " " ⏎` 2, `. . " ' ⏎` 1, `. • ⏎` 1 |
-| 216:10 | 202 | `plexity . We` | `plexity ? We` | `plexity . We` 3, `plexity . ' We` 3, `plexity ? We` 1, `plexity " We` 1 |
-| 219:33 | 205 | `⏎ ° This` | `⏎ • This` | `⏎ ® This` 3, `⏎ ° This` 2, `⏎ • This` 1, `⏎ ° ? This` 1 |
-| 221:8 | 207 | `" * ' Whereas` | `" 1 º Whereas` | `" * ° Whereas` 2, `" * * Whereas` 2, `" * ' Whereas` 1, `" 1 º Whereas` 1 |
-| 221:9 | 207 | `( i . e .` | `( ie .` | `( i . e .` 4, `( ie .` 3, `( A . e .` 1 |
-| 222:35 | 208 | `prejudices -` | `prejudices ' -` | `prejudices ' -` 4, `prejudices ' - -` 3, `prejudices -` 1 |
-| 222:36 | 208 | `⏎ 7 ? Cf . Science` | `⏎ 12 Cf . Science` | `⏎ * ? Cf . Science` 2, `⏎ * * Cf . Science` 2, `⏎ 7 ? Cf . Science` 1, `⏎ 12 Cf . Science` 1 |
-| 224:11 | 210 | `, . . .` | `, . . .` | `, .` 5, `, . . .` 3 |
-| 224:24 | 210 | `tion . ' He` | `tion ? He` | `tion . ' He` 3, `tion . He` 2, `tion . " He` 2, `tion ? He` 1 |
-| 227:9 | 213 | `process ⏎` | `process ⏎` | `process ⏎` 5, `process , ⏎` 3 |
-| 229:10 | 215 | `. " What` | `. " What` | `. " What` 5, `. ' What` 3 |
-| 229:29 | 215 | `discussion * ° is` | `discussion " is` | `discussion * ° is` 3, `discussion * * is` 2, `discussion " is` 1, `discussion ' ° is` 1 |
-| 229:33 | 215 | `" T propose` | `" I propose` | `" I propose` 4, `" T propose` 3, `" TI propose` 1 |
-| 230:3 | 216 | `signs © ⏎ for Then : Noy ⏎` | `signs ⏎ for them ; . . . ⏎` | `signs © ⏎ for Then : Noy ⏎` 1, `signs ⏎ for them ; . . . ⏎` 1, `signs ⏎ forthem : a i ⏎` 1, `signs ⏎ for < themi ; eee ⏎` 1 |
-| 234:23 | 220 | `. . " * The` | `. . " The` | `. . " * The` 2, `. . ' * The` 2, `. . " The` 1, `. ° 3 * The` 1 |
-| 236:6 | 222 | `reality . ' But` | `reality ? But` | `reality . ' But` 4, `reality . But` 3, `reality ? But` 1 |
-| 236:26 | 222 | `: . . . " " Locke` | `: ⏎ " = Locke` | `: . . . " * Locke` 3, `: . . . " ° Locke` 2, `: . . . " " Locke` 1, `: ⏎ " = Locke` 1 |
-| 237:36 | 223 | `⏎ * OFTE EBV ⏎` | `⏎ 3 Cf . II , XIV , 1 . ⏎` | `⏎ * OFTE EBV ⏎` 1, `⏎ 3 Cf . II , XIV , 1 . ⏎` 1, `⏎ " CiS XIV , 1 : ⏎` 1, `⏎ " Cray - t ⏎ AA , ⏎` 1 |
-| 239:35 | 225 | `⏎ * Dr .` | `⏎ * Dr .` | `⏎ * Dr .` 3, `⏎ " Dr .` 3, `⏎ 4Dr .` 1, `⏎ 4 Dr .` 1 |
-| 242:24 | 228 | `" T am` | `" I am` | `" T am` 4, `" I am` 3, `" TI am` 1 |
-| 245:21 | 231 | `Santayana " seems` | `Santayana * seems` | `Santayana " seems` 3, `Santayana ' seems` 2, `Santayana * seems` 1, `Santayana ° seems` 1 |
-| 246:13 | 232 | `coordination , ⏎` | `coordination . ⏎` | `coordination , ⏎` 4, `coordination . ⏎` 4 |
-| 249:16 | 235 | `. He` | `. ' He` | `. He` 4, `. ' He` 4 |
-| 249:34 | 235 | `uns Gegenstiinde gegeben` | `uns Gegenstände gegeben` | `uns Gegenstiinde gegeben` 3, `uns Gegenstände gegeben` 2, `uns Gegenstinde gegeben` 2, `uns Gegenstande gegeben` 1 |
-| 251:15 | 237 | `experience , \| ⏎` | `experience . ⏎` | `experience . ⏎` 4, `experience , ⏎` 3, `experience , \| ⏎` 1 |
-| 252:24 | 238 | `subjectivist . prin - ⏎` | `subjectivist prin - ⏎` | `subjectivist prin - ⏎` 4, `subjectivist . prin - ⏎` 3, `subjectivist prin ¬ ⏎` 1 |
-| 255:21 | 241 | `⏎ erey , expresses` | `⏎ grey , expresses` | `⏎ grey , expresses` 3, `⏎ grey , ' expresses` 3, `⏎ erey , expresses` 1, `⏎ grey ; expresses` 1 |
-| 256:2 | 242 | `scan ' ay perception` | `scan ' lay perception` | `scan ' ay perception` 3, `scan ' my perception` 3, `scan ' lay perception` 1, `scan ^ ay perception` 1 |
-| 256:22 | 242 | `. What` | `. ' What` | `. What` 3, `. ' What` 3, `. . What` 2 |
-| 256:35 | 242 | `' ' sweet` | `' sweet` | `' ' sweet` 5, `' sweet` 3 |
-| 256:35 | 242 | `' ' bitter . ' Thus ⏎` | `' ' bitter ' Thus ⏎` | `' ' bitter . ' Thus ⏎` 3, `' ' bitter ' Thus ⏎` 2, `' ' bitter . Thus ⏎` 1, `' ' bitter . ' Thus ° ⏎` 1 |
-| 259:4 | 245 | `grey . The` | `grey ? The` | `grey . ' The` 4, `grey . The` 3, `grey ? The` 1 |
-| 264:23 | 250 | `latent ' in` | `latent in` | `latent ' in` 4, `latent in` 4 |
-| 265:7 | 251 | `Again . in` | `Again in` | `Again in` 5, `Again . in` 3 |
-| 267:23 | 253 | `subjectivist . princi - ⏎` | `subjectivist princi - ⏎` | `subjectivist . princi - ⏎` 3, `subjectivist princi - ⏎` 3, `subjectivist _ princi - ⏎` 1, `subjectivist princi ¬ ⏎` 1 |
-| 268:12 | 254 | `composed of ⏎ microscopic rés vere , each` | `composed of ⏎ microscopic rēs verc , each` | `composed of ⏎ microscopic rés vere , each` 3, `composed of ⏎ microscopic rēs verc , each` 1, `composed of microscopic rës vere , each` 1, `composed of ⏎ microscopic rés vere ) each` 1 |
-| 273:35 | 259 | `of aleohol -` | `of alcohol -` | `of aleohol -` 4, `of alcohol -` 3, `of aleghol -` 1 |
-| 279:14 | 265 | `presentational * immediacy` | `presentational ' immediacy` | `presentational ' immediacy` 3, `presentational immediacy` 3, `presentational * immediacy` 2 |
-| 280:15 | 266 | `blink . ' Hume` | `blink . Hume` | `blink . ' Hume` 4, `blink . Hume` 3, `blink ? Hume` 1 |
-| 291:15 | 277 | `' forest ' ? may` | `' forest ' may` | `' forest ' may` 4, `' forest ' ? may` 3, `' fgrest ' may` 1 |
-| 291:28 | 277 | `forest ? whenever` | `forest ' whenever` | `forest ? whenever` 5, `forest ' whenever` 3 |
-| 292:8 | 278 | `' for` | `' for` | `' for` 5, `' ? for` 3 |
-| 295:37 | 281 | `. ' This` | `. This` | `. ' This` 4, `. This` 4 |
-| 297:14 | 283 | `cate . The` | `cate ' The` | `cate . The` 4, `cate . ' The` 3, `cate ' The` 1 |
-| 298:35 | 284 | `' belief . ' A` | `' belief ' A` | `' belief . ' A` 2, `' belief ' A` 2, `' belief . A` 2, `' helief " A` 1 |
-| 303:32 | 289 | `help out their` | `help out their` | `help out their` 5, `help cut their` 3 |
-| 307:37 | 293 | `⏎ { Cli Part Te Ch . Vii ⏎` | `⏎ * Cf . Part III , Ch . VI . ⏎` | `⏎ { Cli Part Te Ch . Vii ⏎` 1, `⏎ * Cf . Part III , Ch . VI . ⏎` 1, `⏎ ? Cf . Part III , Ch . VI . ⏎` 1, `⏎ 2Cf - Part Tl , Ch : ⏎` 1 |
-| 311:16 | 297 | `mean ' The` | `mean " The` | `mean ' The` 5, `mean " The` 3 |
-| 313:13 | 299 | `, and` | `, ' and` | `, ' and` 5, `, and` 3 |
-| 315:5 | 301 | `. " ⏎` | `. " ⏎` | `. " ⏎` 4, `. ' ⏎` 3, `. 2 ⏎` 1 |
-| 318:20 | 304 | `. " The` | `. * The` | `. " The` 3, `. * The` 3, `. ' The` 1, `. 4 The` 1 |
-| 318:36 | 304 | `1928 . ⏎ * Still less` | `1928 . ⏎ * Still less` | `1928 . ⏎ * Still less` 3, `1928 . ⏎ " Still less` 2, `1928 ⏎ * Still less` 1, `1928 . ⏎ ill less` 1 |
-| 328:2 | 314 | `⏎ Nors . -` | `⏎ NoTe . -` | `⏎ Nore -` 2, `⏎ Nors . -` 1, `⏎ NoTe . -` 1, `⏎ Norr -` 1 |
-| 331:7 | 317 | `⏎ Tat '` | `⏎ THat '` | `⏎ Tat '` 2, `⏎ THat '` 1, `⏎ Tmar '` 1, `⏎ Tuat '` 1 |
-| 338:6 | 324 | `that to` | `that to` | `that to` 5, `that . to` 3 |
-| 338:20 | 324 | `, ' in` | `, in` | `, in` 5, `, ' in` 3 |
-| 339:36 | 325 | `⏎ * Ch ET KMPicd : ⏎` | `⏎ 1 Cf . II , XXI , 1 . ⏎` | `⏎ * Ch ET KMPicd : ⏎` 1, `⏎ 1 Cf . II , XXI , 1 . ⏎` 1, `⏎ AG 15 XXI , 1 : ⏎` 1, `⏎ $ 504 \| * Ef ) Il , XXI , ⏎` 1 |
-| 342:4 | 328 | `⏎ Norte .` | `⏎ NoTE .` | `⏎ Norn .` 2, `⏎ Norte .` 1, `⏎ NoTE .` 1, `⏎ Nors .` 1 |
 | 345:1 | 331 | `. FEE . incs SECTION 1 if , XI . XII , ⏎ Genetic` | `. FEELINGS ⏎ SECTION ⏎ I . Genetic` | `. FEE . incs SECTION 1 if , XI . XII , ⏎ Genetic` 1, `. FEELINGS ⏎ SECTION ⏎ I . Genetic` 1, `. FEELINGS SECTION Ẹ a8 : ⏎ Genetic` 1, `. , Frenines ⏎ A SECTION i Ly , III . ry . V . ⏎ Genetic` 1 |
 | 345:10 | 331 | `Causa Sut . ⏎ Categories` | `Causa Sui . ⏎ IV . Categories` | `Causa Sui . ⏎ IV . Categories` 2, `Causa Sui . ⏎ Categories` 2, `Causa Sut . . Categories` 2, `Causa Sut . ⏎ Categories` 1 |
 | 345:12 | 331 | `. ⏎ Category` | `. ⏎ V . Category` | `. ⏎ Category` 3, `. . Category` 3, `. ⏎ V . Category` 2 |
@@ -122,26 +48,6 @@ Each is decided on the scan and recorded in scripts/settled.py as (PDF page, bas
 | 346:10 | 332 | `Way Rdle ,` | `Way Rôle ,` | `Way Rdle ,` 2, `Way Rôle ,` 2, `Way Réle ,` 2, `Way Rédle ,` 1 |
 | 346:30 | 332 | `. Tur TRANSMISSION OF FEELINGS ⏎ Ontological` | `. THE TRANSMISSION OF FEELINGS ⏎ I . Ontological` | `. Tue TRANSMISSION oF FEELINGS ⏎ Ontological` 2, `. Tur TRANSMISSION OF FEELINGS ⏎ Ontological` 1, `. THE TRANSMISSION OF FEELINGS ⏎ I . Ontological` 1, `. Tue TRANSMISSION OF FEELINGS ⏎ Ontological` 1 |
 | 347:41 | 333 | `. THE HigHER PHASES OF EXPERIENCE ⏎` | `. THE HIGHER PHIASES OF EXPERIENCE ⏎` | `. THE HigHER PHASES OF EXPERIENCE ⏎` 1, `. THE HIGHER PHIASES OF EXPERIENCE ⏎` 1, `. THe HIGHER PHASES OF EXPERIENCE ⏎` 1, `. THe HIGHER PHASES OF ee ⏎` 1 |
-| 349:29 | 335 | `formaliter " The` | `formaliter ? The` | `formaliter . ' The` 3, `formaliter ? The` 2, `formaliter " The` 1, `formaliter ' The` 1 |
-| 350:0 | 336 | `' objective . ' It is the actual entity as a definite , deter - ⏎ minate , settled fact , stubborn and with unavoidable con - ⏎ sequences` | `' objectivè ' It is the actual entity as a definite , deter - ⏎ minate , settled fact , stubborn and with unavoidable con - ⏎ sequences` | `' objective . ' It is the actual entity as a definite , deter - ⏎ minate , settled fact , stubborn and with unavoidable con - ⏎ sequences` 3, `' objective . It is the actual entity as a definite , deter - ⏎ minate , settled fact , stubborn and with unavoidable con - ⏎ sequences` 2, `' objectivè ' It is the actual entity as a definite , deter - ⏎ minate , settled fact , stubborn and with unavoidable con - ⏎ sequences` 1, `sequences` 1 |
-| 350:3 | 336 | `, ' ⏎` | `, ' ⏎` | `, ' ⏎` 4, `, ⏎` 4 |
-| 350:22 | 336 | `⏎ sentirt .` | `⏎ sentiri .` | `⏎ sentiri .` 5, `⏎ sentirt .` 3 |
-| 351:13 | 337 | `ings . ' The` | `ings ' The` | `ings . ' The` 4, `ings . The` 3, `ings ' The` 1 |
-| 375:3 | 361 | `' stMpLeE physical` | `' sImPLE physical` | `' SIMPLE physical` 3, `' stMpLeE physical` 1, `' sImPLE physical` 1, `' SIMPLE _ physical` 1 |
-| 378:19 | 364 | `, and` | `, ⏎ and` | `, ' and` 4, `, and` 3, `, ⏎ and` 1 |
-| 384:18 | 370 | `feeling . " Even` | `feeling ' Even` | `feeling . ' Even` 4, `feeling . " Even` 3, `feeling ' Even` 1 |
-| 385:14 | 371 | `, ' That` | `, " That` | `, ' That` 4, `, " That` 3, `, / That` 1 |
-| 387:4 | 373 | `⏎ Accorp1ncG to` | `⏎ AccorDINg to` | `⏎ AccorDING to` 3, `⏎ Accorp1ncG to` 1, `⏎ AccorDINg to` 1, `⏎ ACCORDING to` 1 |
-| 397:19 | 383 | `, next .` | `, nexūs .` | `, nexūs .` 3, `, nexus .` 3, `, next .` 2 |
-| 402:14 | 388 | `aversion . ' Thus` | `aversion ' Thus` | `aversion . Thus` 4, `aversion . ' Thus` 3, `aversion ' Thus` 1 |
-| 405:3 | 391 | `⏎ THe nature` | `⏎ THe nature` | `⏎ THe nature` 2, `⏎ Tue nature` 2, `⏎ THE nature` 2, `⏎ TuHeE nature` 1 |
-| 408:14 | 394 | `bare ' it ' ? among` | `bare ' it ' among` | `bare ' it ' ? among` 3, `bare ' it ' among` 3, `bare _ ' 2t ' among` 1, `bare " t ' among` 1 |
-| 408:15 | 394 | `. ' ⏎` | `. ⏎` | `. ' ⏎` 3, `. " ⏎` 3, `. ⏎` 1, `. 2 ⏎` 1 |
-| 415:33 | 401 | `fact , ⏎` | `fact . ⏎` | `fact , ⏎` 5, `fact . ⏎` 3 |
-| 418:7 | 404 | `Socratic ? is` | `Socratic ' is` | `Socratic ' is` 5, `Socratic ? is` 3 |
-| 421:31 | 407 | `might be , in` | `might be , ' in` | `might be , ' in` 4, `might be , in` 3, `might he , ' in` 1 |
-| 427:16 | 413 | `and _ predicate` | `and predicate` | `and _ predicate` 5, `and predicate` 3 |
-| 441:36 | 427 | `experience , ⏎ * Cf . my Religion` | `experience . ⏎ 1 Cf . my Religion` | `experience , ⏎ * Cf . my Religion` 2, `experience . ⏎ 1 Cf . my Religion` 2, `experience . ⏎ * Cf . my Religion` 2, `experience . ⏎ * fm ) Religion` 1 |
 | 445:1 | 431 | `. CoorRDINATR DIvIsIONn SECTION I . 1a FE RL . Ey . ⏎ Genetic` | `. COORDINATE DIVISION ⏎ SECTION ⏎ I . Genetic` | `. CoorRDINATR DIvIsIONn SECTION I . 1a FE RL . Ey . ⏎ Genetic` 1, `. COORDINATE DIVISION ⏎ SECTION ⏎ I . Genetic` 1, `. COORDINATE DIVISION SECTION i II . ILI . IV . III . . Points , Regions , Loci ; Irrelevance of Dimensions . ⏎ Genetic` 1, `. Coorpinatn Division SECTION id . iL Hil . Ly FARE ⏎ Genetic` 1 |
 | 445:24 | 431 | `⏎ Cuapter II . EXTENSIVE CONNECTION ⏎ Extensive` | `⏎ CHAPTER II . EXTENSIVE CONNECTION ⏎ I . Extensive` | `⏎ Cuapter II . EXTENSIVE CONNECTION ⏎ Extensive` 1, `⏎ CHAPTER II . EXTENSIVE CONNECTION ⏎ I . Extensive` 1, `⏎ CHAPTER II ] . EXTENSIVE CONNECTION . Extensive` 1, `⏎ Cuapter II . ExtTenstv - E CONNECTION . Extensive` 1 |
 | 446:0 | 432 | `CuapTer Ill . Friar Loct ⏎ SECTION ⏎ I . Euclid` | `CHAPTER III . FLAT LOCI ⏎ SECTION ⏎ I . Euclid` | `CuapTer Ill . Friar Loct ⏎ SECTION ⏎ I . Euclid` 1, `CHAPTER III . FLAT LOCI ⏎ SECTION ⏎ I . Euclid` 1, `CHAPTER III . Fiat Loci ⏎ SECTION i ⏎ I . Euclid` 1, `Cuapter III . Fuat Loct SECTION ⏎ I . ⏎ I . ⏎ Li ⏎ LV . ⏎ V . ⏎ IL . ⏎ Ill . ⏎ Il . ⏎ III . ⏎ Euclid` 1 |
@@ -150,43 +56,8 @@ Each is decided on the scan and recorded in scripts/settled.py as (PDF page, bas
 | 446:22 | 432 | `. ⏎ IV . Structural` | `. ⏎ IV . Structural` | `. ⏎ IV . Structural` 4, `. ⏎ Structural` 3, `. . Structural` 1 |
 | 446:25 | 432 | `⏎ V . The` | `⏎ V . The` | `⏎ V . The` 4, `⏎ The` 4 |
 | 446:32 | 432 | `⏎ II . Strain` | `⏎ II . Strain` | `⏎ II . Strain` 4, `⏎ Strain` 4 |
-| 453:31 | 439 | `of nexus of` | `of nexūs of` | `of nexus of` 4, `of nexūs of` 4 |
-| 454:0 | 440 | `subject . This` | `subject . " This` | `subject . ' This` 3, `subject . This` 2, `subject . " This` 1, `subject . 2 . This` 1 |
-| 454:36 | 440 | `of Philosophy , ⏎ Heciepaineh and Scientific Method` | `of Philosophy ⏎ Psychology , and Scientific Method` | `of Philosophy , ⏎ Heciepaineh and Scientific Method` 1, `of Philosophy ⏎ Psychology , and Scientific Method` 1, `of Philosophy , ⏎ eee ) and Scientific Method` 1, `of Philosoph ⏎ ROO , ond Scienitfic Method` 1 |
-| 464:0 | 450 | `Such` | `DIAGRAMS I ⏎ ( iv ) ⏎ B ⏎ ( V ) ⏎ ( vi ) ⏎ B ⏎ B ⏎ Such` | `Such` 1, `DIAGRAMS I ⏎ ( iv ) ⏎ B ⏎ ( V ) ⏎ ( vi ) ⏎ B ⏎ B ⏎ Such` 1, `( i ) k ⏎ A ⏎ ( iii ) ( iv ) ⏎ A ⏎ ( v ) ( vi ) ⏎ Such` 1, `( i ) ° ⏎ ( iii ) ( iv ) ⏎ ' A ( ⏎ ( v ) ( vi ) ⏎ Such` 1 |
 | 465:0 | 451 | `( ii ) ⏎ eet Sene ⏎ ( iii ) ⏎ ere ⏎ C ⏎` | `451 ⏎ ( i ) ⏎ ( ii ) ⏎ ( iii ) ⏎` | `( ii ) ⏎ eet Sene ⏎ ( iii ) ⏎ ere ⏎ C ⏎` 1, `451 ⏎ ( i ) ⏎ ( ii ) ⏎ ( iii ) ⏎` 1, `( ii ) ⏎ ( i ) ⏎ ( iii ) ⏎ Ce ⏎ Cc ⏎` 1, `( ii ) ⏎ Be ⏎ ( iii ) ⏎ Sze ⏎ C ⏎` 1 |
-| 469:1 | 455 | `set 8 . ⏎` | `set 3 . ⏎` | `set 8 . ⏎` 2, `set @ . ⏎` 2, `set 3 . ⏎` 1, `set § . ⏎` 1 |
-| 469:9 | 455 | `the serial ~ ⏎` | `the serial ⏎` | `the serial ⏎` 4, `the serial ~ ⏎` 3, `the seria ⏎` 1 |
-| 469:20 | 455 | `if q and 8 be` | `if a and 3 be` | `if q and 8 be` 1, `if a and 3 be` 1, `if a and ĝ be` 1, `if @ and @ be` 1 |
-| 469:23 | 455 | `of a , Ay say` | `of a , Az say` | `of a , Az say` 3, `of a , Ay say` 1, `of a , As say` 1, `of gq , Az say` 1 |
-| 474:3 | 460 | `⏎ Mopern physical` | `⏎ MoDern physical` | `⏎ Mopern physical` 3, `⏎ MoDern physical` 1, `⏎ Movern physical` 1, `⏎ MoperN physical` 1 |
-| 474:19 | 460 | `equality , ' ' evenly placed , ' ' without . bias . ' ⏎ Euclid '` | `equality , ' evenly placed , ' without bias . ? ⏎ Euclid '` | `equality , ' ' evenly placed , ' ' without bias . ' ⏎ Euclid '` 2, `equality , ' ' evenly placed , ' ' without bias . ' ⏎ Kuclid '` 2, `equality , ' ' evenly placed , ' ' without . bias . ' ⏎ Euclid '` 1, `equality , ' evenly placed , ' without bias . ? ⏎ Euclid '` 1 |
-| 475:6 | 461 | `all . He` | `all ' He` | `all . He` 2, `all . ' He` 2, `all ' He` 1, `all ? He` 1 |
-| 475:32 | 461 | `. " This` | `. ' This` | `. ' This` 4, `. " This` 3, `. 1 This` 1 |
-| 479:15 | 465 | `let u ⏎` | `let u ⏎` | `let u ⏎` 3, `let ⏎` 2, `let y ⏎` 1, `let p ⏎` 1 |
-| 479:17 | 465 | `, 4 and v ,` | `, u and v ,` | `, 4 and v ,` 2, `, u and v ,` 2, `, 1 and v ,` 1, `, p and y ,` 1 |
-| 479:28 | 465 | `by w and` | `by u and` | `by u and` 2, `by p and` 2, `by w and` 1, `by y and` 1 |
-| 479:28 | 465 | `by y .` | `by v .` | `by y .` 4, `by v .` 3, `by vy .` 1 |
-| 479:28 | 465 | `since y and y are` | `since u and v are` | `since y and y are` 2, `since p and y are` 2, `since u and v are` 1, `since p and v are` 1 |
-| 481:14 | 467 | `( 1 )` | `( i )` | `( i )` 4, `( 4 )` 3, `( 1 )` 1 |
-| 482:0 | 468 | `( icoc )` | `( ioos )` | `( { ooc )` 2, `( icoc )` 1, `( ioos )` 1, `( ioog )` 1 |
-| 486:3 | 472 | `⏎ THERE is` | `⏎ THEre is` | `⏎ THERE is` 2, `⏎ THEre is` 1, `⏎ TuereE is` 1, `⏎ Tuene is` 1 |
-| 488:30 | 474 | `form , ⏎` | `form . ⏎` | `form . ⏎` 4, `form , ⏎` 3, `form ⏎` 1 |
-| 493:5 | 479 | `( ie .` | `( i . e .` | `( ie .` 5, `( i . e .` 3 |
-| 497:30 | 483 | `the nexus of` | `the nexūs of` | `the nexūs of` 5, `the nexus of` 3 |
-| 500:26 | 486 | `but cf .` | `but cf .` | `but cf .` 4, `but ef .` 4 |
-| 500:33 | 486 | `( Le .` | `( ie .` | `( i . e .` 4, `( ie .` 3, `( Le .` 1 |
-| 507:14 | 493 | `are nexus ⏎` | `are nexūs ⏎` | `are nexus ⏎` 5, `are nexūs ⏎` 3 |
-| 519:3 | 505 | `line / and` | `line l and` | `line l and` 3, `line / and` 2, `line 1 and` 2, `line J and` 1 |
-| 519:7 | 505 | `plane x in` | `plane n in` | `plane x in` 3, `plane n in` 2, `plane z in` 2, `plane zx in` 1 |
-| 519:10 | 505 | `line / ;` | `line l ;` | `line / ;` 3, `line l ;` 3, `line 1 ;` 2 |
-| 519:16 | 505 | `intersecting / ,` | `intersecting 1 ,` | `intersecting / ,` 3, `intersecting J ,` 3, `intersecting 1 ,` 1, `intersecting l ,` 1 |
-| 519:36 | 505 | `and Beitrége zur Geometrie ⏎` | `and ⏎ Beiträge zur ⏎ Geometrie ⏎` | `and Beitrage zur Geometre ⏎` 3, `and Beitrége zur Geometrie ⏎` 1, `and ⏎ Beiträge zur ⏎ Geometrie ⏎` 1, `and Beiträge zur Geometrie ⏎` 1 |
-| 522:1 | 508 | `. In` | `. ® In` | `. * In` 2, `. ' In` 2, `. In` 1, `. ® In` 1 |
-| 522:24 | 508 | `body . ' ⏎ ® This theory` | `body ? ⏎ 3This theory` | `body . ' ⏎ ° This theory` 2, `body . ' ⏎ * This theory` 2, `body . ' ⏎ ® This theory` 1, `body ? ⏎ 3This theory` 1 |
-| 522:35 | 508 | `publication , ⏎` | `publication . ⏎` | `publication , ⏎` 5, `publication . ⏎` 3 |
 | 525:18 | 511 | `. Gop AND THE WORLD ⏎ I . Permanence` | `. GOD AND THE WORLD ⏎ I . Permanence` | `. Gop AND THE WORLD ⏎ I . Permanence` 3, `. Gop AND THE WoRLD ⏎ Permanence` 2, `. GOD AND THE WORLD ⏎ I . Permanence` 1, `. Gop AND THE WorRLD ⏎ I . Permanence` 1 |
-| 536:35 | 522 | `⏎ * Cf . Metaphysics 1072 , trans . by Professor W . D . Ross . My atten - ⏎ tion was called to the appositeness of this particular quotation by © ⏎ Mr . F . J . Carson . ⏎` | `⏎ 1 Cf . Metaphysics 1072 , trans by Professor W . D . Ross . My atten - ⏎ tion was called to the appositeness of this particular quotation by ⏎ Mr . F . J . Carson . ⏎` | `⏎ * Cf . Metaphysics 1072 , trans . by Professor W . D . Ross . My atten - ⏎ tion was called to the appositeness of this particular quotation by ⏎ Mr . F . J . Carson . ⏎` 2, `⏎ * Cf . Metaphysics 1072 , trans . by Professor W . D . Ross . My atten - ⏎ tion was called to the appositeness of this particular quotation by © ⏎ Mr . F . J . Carson . ⏎` 1, `⏎ 1 Cf . Metaphysics 1072 , trans by Professor W . D . Ross . My atten - ⏎ tion was called to the appositeness of this particular quotation by ⏎ Mr . F . J . Carson . ⏎` 1, `⏎ * Cf . Metaphysics 1072 , trans . by Professor W . D . Ross . My atten - ⏎ tion A called to the appositeness of this particular quotation by ⏎ Mr . F . J . Carson . ⏎` 1 |
 | 549:0 | 535 | `INDEX ⏎` | `x ⏎ i ⏎ \| ⏎ a ee ae ae at ⏎ J ⏎ y ; 2 ⏎ i ⏎ = ! ⏎ 7 7 ⏎ i i ⏎ A n ⏎ - - - e . ⏎ a ie ⏎ - ro ⏎ £ f 6 ⏎ E a S ⏎ Í ⏎ P ⏎ . à ⏎ . ⏎ i ⏎ Dà ' ⏎ r i ⏎ 4 ⏎ m a y ⏎ a i ⏎ 1 ⏎ + ⏎ A - A ⏎ i ⏎ 7 ⏎ + y 4 Lan ⏎ is Ts l í ⏎ - ⏎` | `INDEX ⏎` 1, `x ⏎ i ⏎ \| ⏎ a ee ae ae at ⏎ J ⏎ y ; 2 ⏎ i ⏎ = ! ⏎ 7 7 ⏎ i i ⏎ A n ⏎ - - - e . ⏎ a ie ⏎ - ro ⏎ £ f 6 ⏎ E a S ⏎ Í ⏎ P ⏎ . à ⏎ . ⏎ i ⏎ Dà ' ⏎ r i ⏎ 4 ⏎ m a y ⏎ a i ⏎ 1 ⏎ + ⏎ A - A ⏎ i ⏎ 7 ⏎ + y 4 Lan ⏎ is Ts l í ⏎ - ⏎` 1 |
 | 551:10 | 537 | `497 ⏎ Bixler , Professor J . 8 . , 106n ⏎ Bradley , Vil , vill , 69 , 85 , 23Uj \ iaols ⏎ 289 , 304 , 349 ⏎ Carr , Professor Wildon , 65 ⏎ Carson , A awe Can Des ⏎ Cayley , Arthur , 149 , 505 , 507 ⏎ de Laguna , Professor T . , 440 , 454 ⏎ Democritus , 146 , 471 ⏎ Descartes , v , 1x , 9 , 10 , 16 , 29 , 63 - ⏎ 65 , 76 - 86 , 97 , 107 , 112 , 116 - 126 , ⏎ 140 , 186 , 196 , 198 , 206 - 209 , 213 - ⏎ 233 , 239 - 243 , 260 , 263 , 289 , 319 , ⏎ 335 , 365 , 371 , 441 , 471 , 495 , 496 , ⏎ 508 ⏎ Dewey , John , vii ⏎ Euclid , 97 , 460 ⏎ Ezekiel , 131 ⏎ Freud , 48 ⏎ Galileo , ix , 75 ⏎ Haldane , Elizabeth , 65n ⏎ Heath , Sir T . L . , 460 , 461 ⏎ Hegel , 16 ⏎ Henderson , Professor L . J . , 136 ⏎ Heraclitus , 318 , 471 ⏎ Hume , v , vi , 16 , 63 , 64 , 76 - 80 , 84 , ⏎ 87 , 89 , 114 , 125 , 127 , 129 , 132 - ⏎ 537 ⏎ 134 , 140 , 144 , 172 - 175 , 179 - 181 , ⏎ 187 - 189 , 196 , 198 - 216 , 221 - 237 , ⏎ 238 - 253 , 259 , 263 - 267 , 270 , 272 , ⏎ 348 , 370 , 371 , 377 , 380 - 382 , 389 , ⏎ 480 - 482 , 497 , 520 , 521 ⏎ James , William , vii , 78 , 105 , 106 ⏎ Jebb , Sir Richard , 143 ⏎ Jowett , 126 ⏎ Justinian , 519 ⏎ Kant , vi` | `497 ⏎ Kant , vi` | `497 ⏎ Bixler , Professor J . 8 . , 106n ⏎ Bradley , Vil , vill , 69 , 85 , 23Uj \ iaols ⏎ 289 , 304 , 349 ⏎ Carr , Professor Wildon , 65 ⏎ Carson , A awe Can Des ⏎ Cayley , Arthur , 149 , 505 , 507 ⏎ de Laguna , Professor T . , 440 , 454 ⏎ Democritus , 146 , 471 ⏎ Descartes , v , 1x , 9 , 10 , 16 , 29 , 63 - ⏎ 65 , 76 - 86 , 97 , 107 , 112 , 116 - 126 , ⏎ 140 , 186 , 196 , 198 , 206 - 209 , 213 - ⏎ 233 , 239 - 243 , 260 , 263 , 289 , 319 , ⏎ 335 , 365 , 371 , 441 , 471 , 495 , 496 , ⏎ 508 ⏎ Dewey , John , vii ⏎ Euclid , 97 , 460 ⏎ Ezekiel , 131 ⏎ Freud , 48 ⏎ Galileo , ix , 75 ⏎ Haldane , Elizabeth , 65n ⏎ Heath , Sir T . L . , 460 , 461 ⏎ Hegel , 16 ⏎ Henderson , Professor L . J . , 136 ⏎ Heraclitus , 318 , 471 ⏎ Hume , v , vi , 16 , 63 , 64 , 76 - 80 , 84 , ⏎ 87 , 89 , 114 , 125 , 127 , 129 , 132 - ⏎ 537 ⏎ 134 , 140 , 144 , 172 - 175 , 179 - 181 , ⏎ 187 - 189 , 196 , 198 - 216 , 221 - 237 , ⏎ 238 - 253 , 259 , 263 - 267 , 270 , 272 , ⏎ 348 , 370 , 371 , 377 , 380 - 382 , 389 , ⏎ 480 - 482 , 497 , 520 , 521 ⏎ James , William , vii , 78 , 105 , 106 ⏎ Jebb , Sir Richard , 143 ⏎ Jowett , 126 ⏎ Justinian , 519 ⏎ Kant , vi` 1, `497 ⏎ Kant , vi` 1, `497 ⏎ Bixler , Professor J . S , ⏎ Bradley , vii , vili , 69 , 25 , D 281 , ⏎ 289 , 304 , 349 ⏎ Carr , Professor Wildon , 65 ⏎ Carson , W EEJ O22 ⏎ Cayley , Arthur , 149 , 505 , 507 ⏎ de Laguna , Professor T . , 440 , 454 ⏎ Democritus , 146 , 471 ⏎ Descartes , v , ix , 9 , 10 , 16 , 29 , 63 - ⏎ 65 , 76 - 86 , 97 , 107 , 112 , 116 - 126 , ⏎ 140 , 186 , 196 , 198 , 206 - 209 , 218 - ⏎ 233 , 239 - 243 , 260 , 263 , 289 , 319 , ⏎ 335 , 365 , 371 , 441 , 471 , 495 , 496 , ⏎ 508 ⏎ Dewey , John , vii ⏎ Euclid , 97 , 460 ⏎ Ezekiel , 131 ⏎ Freud , 48 ⏎ Galileo , ix , 75 ⏎ Haldane , Elizabeth , 65n ⏎ Heath , Sir T . L . , 460 , 461 ⏎ Hegel , ⏎ Henderson , Professor L . J . , 136 ⏎ Heraclitus , 318 , 471 ⏎ Hume , v , vi , 16 , 63 , 64 , 76 - 80 , 84 , ⏎ 87 , 89 , 114 , 125 , 127 , 129 , 132 - 587 ⏎ 134 , 140 , 144 , 172 - 175 , 179 - 181 , ⏎ 187 - 189 , 196 , 198 - 216 , 221 - 237 , ⏎ 238 - 253 , 259 , 263 - 267 , 270 , 272 , ⏎ 348 , 370 , 371 , 377 , 380 - 382 , 389 , ⏎ 480 - 482 , 497 , 520 , 521 ⏎ James , William , vii , 78 , 105 , 106 ⏎ Jebb , Sir Richard , 143 ⏎ Jowett , 126 ⏎ Justinian , 519 ⏎ vi` 1, `497 ⏎ Bixler , Professor ae ts ⏎ Bradley , vil , vuli , 69 , 85 , 087 , 281 , ⏎ 289 , 304 , 349 ⏎ Carr , Professor Wildon , 65 ⏎ Carson , W . ELE , 522 ⏎ Cayley , Arthur , 149 , 505 , 507 ⏎ de Laguna , Professor T . , 440 , 454 ⏎ Democritus , 146 , 471 ⏎ ' Descartes , v , 1x , 9 , 10 , 16 , 29 , 63 - ⏎ 65 , 76 - 86 , 97 , 107 , 112 , 116 - 126 , ⏎ 140 , 186 , 196 , 198 , 206 - 209 , 218 - ⏎ 233 , 239 - 243 , 260 , 263 , 289 , 319 , ⏎ 335 , 365 , 371 , 441 , 471 , 495 , 496 , ⏎ 508 ⏎ Dewey , John , vii ⏎ Euclid , 97 , 460 ⏎ Ezekiel , 131 ⏎ Freud , 48 ⏎ Galileo , ix , 75 ⏎ Haldane , Elizabeth , 65n ⏎ Heath , Sir T . L . , 460 , 461 ⏎ Hegel , 16 ⏎ Henderson , Professor L . J . , 136 ⏎ Heraclitus , 318 , 471 ⏎ Hume , v , vi , 16 , 63 , 64 , 76 - 80 , 84 , ⏎ 87 , 89 , 114 , 125 , 127 , 129 , ' 132 - ⏎ 537 ⏎ 134 , 140 , 144 , 172 - 175 , 179 - 181 , ⏎ 187 - 189 , 196 , 198 - 216 , 221 - 237 , ⏎ 238 - 253 , 259 , 263 - 267 , 270 , 272 , ⏎ 348 , 370 , 371 , 377 , 380 - 382 , 389 , ⏎ 480 - 482 , 497 , 520 , 521 ⏎ James , William , vii , 78 , 105 , 106 ⏎ Jebb , Sir Richard , 143 ⏎ Jowett , 126 ⏎ Justinian , 519 ⏎ vi` 1 |
 | 551:50 | 537 | `⏎ 264 , 270` | `⏎ 270` | `⏎ 264 , 270` 3, `⏎ 270` 2, `⏎ , 270` 2, `⏎ ne . 270` 1 |

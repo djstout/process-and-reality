@@ -346,7 +346,7 @@ def join(toks):
     for t in toks:
         if not s:
             s = t
-        elif t in ",.;:?!)]’”" or t in "-—" or s[-1] in "([‘“—" or s.endswith("-") \
+        elif t in ",.;:?!)]’”" or t in "-—" or t[0] in "₀₁₂₃₄₅₆₇₈₉" or s[-1] in "([‘“—" or s.endswith("-") \
                 or t == "'" and s[-1].isalnum() \
                 or s[-1] in "'’" and len(s) > 1 and s[-2].isalnum() and t in ("s", "t", "d", "ll", "re", "ve", "m"):
             s += t
