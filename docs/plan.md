@@ -10,7 +10,7 @@ Cambridge xxiii + 509 pp.).
 The 1929 printings are notoriously faulty. The 1978 "corrected edition" (Free Press, ed. David Ray Griffin and Donald
 W. Sherburne) lists over 700 corrections, about 350 of them places where the two 1929 editions disagree. That edition
 is in copyright as an edition (1978) and is **not** used as a source. Its editorial apparatus, pagination and wording
-are not copied. The Reader's Edition corrects obvious misprints on its own authority, listing each one, and prints
+are not copied. The Anamnesis Edition corrects obvious misprints on its own authority, listing each one, and prints
 Whitehead's own corrigenda slip.
 
 ## Edition and scans

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the Reader's Edition EPUB of *Process and Reality* (Alfred North Whitehead; Macmillan, New York, 1929).
+"""Build the Anamnesis Edition EPUB of *Process and Reality* (Alfred North Whitehead; Macmillan, New York, 1929).
 
     python3 scripts/build_epub.py      # writes build/Process and Reality.epub
 
@@ -39,8 +39,8 @@ CSS = Path(__file__).resolve().parent / "book.css"
 OUT = ROOT / "build" / "Process and Reality.epub"
 BOOK_ID = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, "reader-edition/process-and-reality/1929"))
 
-# The Reader's Edition: its number (raise it for each release) and who prepared it
-EDITION, EDITION_YEAR, EDITOR = "1.0", "2026", "Daniel Stout II"
+# The Anamnesis Edition: its number (raise it for each release) and who prepared it
+EDITION, EDITION_YEAR, EDITOR = "1.1", "2026", "Daniel Stout II"
 REPO = "https://github.com/djstout/process-and-reality"
 SCAN = "https://archive.org/details/processrealityes00whit_1"
 
@@ -519,7 +519,7 @@ def corrigenda_doc(page_file):
 
 def title_page():
     return page_doc("Process and Reality", f"""<div class="title-page" epub:type="titlepage">
-  <p class="edition-tag">{pb("iii")}1929 · Reader’s Edition</p>
+  <p class="edition-tag">{pb("iii")}1929 · Anamnesis Edition</p>
   <h1 class="book-title">Process and Reality</h1>
   <p class="book-subtitle">An Essay in Cosmology</p>
   <p class="colophon-small">Gifford Lectures Delivered in the University of Edinburgh During the Session 1927–28</p>
@@ -529,7 +529,7 @@ def title_page():
   <p class="colophon-small">F.R.S., Sc.D., LL.D.<br/><i>Fellow of Trinity College in the University of Cambridge
   and Professor of Philosophy in Harvard University</i></p>
   <p class="colophon-small">New York: The Macmillan Company · Cambridge, England: At the University Press · 1929</p>
-  <p class="colophon-small">{pb("iv")}Reader’s Edition {EDITION} · Prepared by {EDITOR}</p>
+  <p class="colophon-small">{pb("iv")}Anamnesis Edition {EDITION} · Prepared by {EDITOR}</p>
 </div>""")
 
 
@@ -549,7 +549,7 @@ def contents_page(secs):
                 rows.append("</ul>")
     rows.append('<ul class="toc-list"><li><a href="index.xhtml">Index</a> <span class="toc-pg">p. 537</span></li>'
                 '<li><a href="corrigenda.xhtml">Corrigenda</a> <span class="toc-pg">p. 547</span></li></ul>'
-                '<h2 class="toc-group">Reader’s Edition</h2><ul class="toc-list">'
+                '<h2 class="toc-group">Anamnesis Edition</h2><ul class="toc-list">'
                 '<li><a href="about.xhtml">About This Edition</a></li></ul>')
     first = rows[0].replace('<li>', f'<li>{pb("xi")}', 1)
     return page_doc("Contents", header("Contents") + first + "\n".join(rows[1:]).replace(
@@ -594,7 +594,7 @@ def nav_doc(secs, page_targets):
 
 def edition_credit():
     return (f'<h2 class="section-heading">This Edition</h2>'
-            f'<p class="first">Reader’s Edition {EDITION}, {EDITION_YEAR}. Prepared by {EDITOR}.</p>'
+            f'<p class="first">Anamnesis Edition {EDITION}, {EDITION_YEAR}. Prepared by {EDITOR}.</p>'
             f'<p>The latest version, the scan it was made from and the scripts that build it are at '
             f'<a href="{REPO}">{REPO.removeprefix("https://")}</a>, where you can also report a mistake.</p>')
 
@@ -624,7 +624,7 @@ def opf(files, images):
 <meta refines="#editor" property="role" scheme="marc:relators">edt</meta>
 <dc:language>en</dc:language>
 <dc:date>1929</dc:date>
-<dc:publisher>Reader's Edition</dc:publisher>
+<dc:publisher>Anamnesis Edition</dc:publisher>
 <dc:description>An Essay in Cosmology. The Gifford Lectures of 1927-28, in the first American edition (Macmillan, 1929), rebuilt from a scan, keeping its page numbers, with its notes linked, its two diagrams, and its indexes linked to the pages.</dc:description>
 <dc:source>{SCAN}</dc:source>
 <meta property="dcterms:modified">{modified}</meta>

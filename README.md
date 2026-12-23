@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="artwork/cover.jpg" alt="Cover of the Reader's Edition: Process and Reality, by Alfred North Whitehead, 1929" width="260">
+  <img src="artwork/cover.jpg" alt="Cover of the Anamnesis Edition: Process and Reality, by Alfred North Whitehead, 1929" width="260">
 </p>
 
 <h1 align="center">Process and Reality</h1>
@@ -7,12 +7,12 @@
 <p align="center">
   <em>An Essay in Cosmology, by Alfred North Whitehead<br>
   Gifford Lectures delivered in the University of Edinburgh during the session 1927–28 · first edition (1929)</em><br>
-  A Reader's Edition for phones, e-readers and print
+  An Anamnesis Edition for phones, e-readers and print
 </p>
 
 <p align="center">
-  <a href="https://github.com/djstout/process-and-reality/releases/latest/download/Process.and.Reality.epub"><b>Reader's Edition EPUB</b></a> ·
-  <a href="https://github.com/djstout/process-and-reality/releases/latest/download/Process.and.Reality.pdf"><b>Reader's Edition PDF</b></a><br>
+  <a href="https://github.com/djstout/process-and-reality/releases/latest/download/Process.and.Reality.epub"><b>Anamnesis Edition EPUB</b></a> ·
+  <a href="https://github.com/djstout/process-and-reality/releases/latest/download/Process.and.Reality.pdf"><b>Anamnesis Edition PDF</b></a><br>
   <a href="https://archive.org/download/processrealityes00whit_1/processrealityes00whit_1.pdf">Original book (PDF)</a> ·
   <a href="https://github.com/djstout/process-and-reality/releases">All releases</a>
 </p>
@@ -26,12 +26,12 @@ perishes into the data of those that follow. Part I sets out the scheme of categ
 philosophers from Descartes and Locke to Hume and Kant, and against the physics of his day; Part III is the theory of
 prehensions, or feelings; Part IV is a theory of extension, of regions and their connections; and Part V, the
 shortest, turns to the ideal opposites and to God and the world. Each Part opens with an Abstract of its chapters,
-section by section. This Reader's Edition rebuilds the first edition, published by Macmillan in New York in 1929,
+section by section. This Anamnesis Edition rebuilds the first edition, published by Macmillan in New York in 1929,
 from a scan, so you can read it comfortably on a phone or e-reader, or print it.
 
 ## Downloads
 
-### The Reader's Edition
+### The Anamnesis Edition
 
 | File | Description |
 |---|---|
