@@ -182,10 +182,11 @@ def in_dictionary(w):
     global _DICT
     if _DICT is None:
         _DICT = {x.strip().lower() for x in open("/usr/share/dict/words", encoding="utf-8")}
-    if w in _DICT or w.replace("our", "or") in _DICT or w.replace("ll", "l") in _DICT:   # British spellings
-        return True
-    return any(w.endswith(x) and (w[:-len(x)] in _DICT or w[:-len(x)] + "e" in _DICT or w[:-len(x)] + "y" in _DICT)
-               for x in SUFFIXES)
+    for v in {w, w.replace("our", "or"), w.replace("ll", "l")}:      # British spellings
+        if v in _DICT or any(v.endswith(x) and (v[:-len(x)] in _DICT or v[:-len(x)] + "e" in _DICT
+                                                or v[:-len(x)] + "y" in _DICT) for x in SUFFIXES):
+            return True
+    return False
 
 
 def join_lines(a, b, words):
