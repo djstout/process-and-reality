@@ -36,7 +36,7 @@ def entries(lines):
     out = []
     for i, line in enumerate(lines, 1):
         s = line.strip()
-        if not s or s.startswith("#"):
+        if not s or s.startswith(("#", "<!--")):
             continue
         if out and (re.match(r"^[\divx]+(?:[,\-–n ]|$)", s) or s[0].islower() and not s.startswith(("de ", "von "))):
             e = out[-1]

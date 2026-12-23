@@ -1,5 +1,6 @@
 # Index of Proper Names
 
+<!-- Page 551 -->
 Alexander, S., 42, 65
 Aquinas, Thomas, 16, 166
 Aristotle, v, 16, 32, 45, 63, 79, 80,
@@ -76,6 +77,7 @@ Newton, vi, ix, 15, 109, 110, 111,
 Northrop, Professor F. S. C., 508
 Nunn, Professor T. P., vii
 Plato, v, ix, 11, 16, 63, 67, 68, 70,
+<!-- Page 552 -->
 94, 97, 111, 126-129, 140-147, 209,
 241, 318, 319, 370, 381, 461
 Ross, Professor W. D., 79, 522
@@ -95,6 +97,7 @@ Zeno, 53, 105, 106, 107, 468
 
 # Index of Terms
 
+<!-- Page 553 -->
 Abruptness, 280, 284, 287
 Absolute idealism, viii, 11, 178,
 304
@@ -187,6 +190,7 @@ Concreteness, 129, 433
 Conformal feelings (responsive
 feeling), 173, 176-178, 246, 249,
 250, 261, 273, 320
+<!-- Page 554 -->
 Conformal propositions, 284, 285,
 290
 Conformation, 364, 369, 527
@@ -298,6 +302,7 @@ Evenly, 460, 468
 Event, 113, 124, 352
 Everlasting, 524-533
 Evil, 517
+<!-- Page 555 -->
 Ex absurdo proofs, viii, 12
 Exclusiveness, 68-71, 367, 417, 528
 Existence, categories of, 30
@@ -409,6 +414,7 @@ Indicative feeling, 397-405, 411-
 Indicative system, 296, 297
 Induction, 309-316
 Inferential judgment, 418
+<!-- Page 556 -->
 Infinitesimals, 500, 506, 507
 Ingression, 34, 38, 63, 66, 245, 356,
 444
@@ -517,6 +523,7 @@ Objectification, immediate and
 mediate, 468
 Objectivé, 72, 118, 128, 327, 336,
 363
+<!-- Page 557 -->
 Objective datum, 162, 243, 338, 355,
 361
 Objective diversity, category of,
@@ -630,6 +637,7 @@ Propositional feelings, 249, 378,
 Propositions, 17, 32, 82, 280-316,
 338, 342, 348, 372, 391-405, 437
 Psychological fields, 497, 508
+<!-- Page 558 -->
 Psychological physiology, 157, 158
 Publicity, 229, 443-445, 502
 Punctual, 457
@@ -741,6 +749,7 @@ Subjective unity, category of, 39,
 Subjectivist Principle, The, 231,
 235-254, 288-291
 Subsistence, 73
+<!-- Page 559 -->
 Substance, ix, 28, 32, 44, 75, 79, 86,
 116, 129, 135, 207, 209, 222, 239,
 311, 318

@@ -45,6 +45,12 @@ FIRST, LAST = 7, 547   # the preface to the last page of text
 SKIP = {13, 14, 16, 70, 344, 444, 524}
 # The figures (scripts/figures.py): PDF page -> (image, how many of the page's first lines are the readings of it)
 FIGURES = {464: ("diagrams-1", 0), 465: ("diagrams-2", 5)}                                    # contents, blank versos
+# Lines that carry on their paragraph though the line above seems to end one: its box is wrong (a pencil underline,
+# a box merged with the next). Each checked on the scan.
+CARRY_ON = [(263, "This word ‘feeling’"), (408, "Thus the proposition is in fact"), (409, "That question concerns"),
+            (409, "Such an actual entity")]
+# Lines that begin a paragraph though their indent reads too small. Checked on the scan.
+NEW_PARAGRAPH = [(47, "(i) That the actual world is a process")]
 MARK = r"(?:[*°®•†‡§¶]|\d{1,2})"
 NOTE_START = re.compile(rf"^{MARK}(?:\s+(?=\S)|(?=[A-Z“‘(]))")
 
@@ -291,7 +297,9 @@ def main():
                     flush()
                     cur = ["note", "[?] " + l]
                 continue
-            starts = ind > INDENT or ended
+            # a line beginning in lower case carries on its paragraph, whatever its box says
+            starts = (ind > INDENT or ended or any(p == q and l.startswith(w) for q, w in NEW_PARAGRAPH)) and \
+                not re.match(r"[a-z]", l) and not any(p == q and l.startswith(w) for q, w in CARRY_ON)
             ended = ends
             block = "small" if kind == "small" else "body"
             if cur and cur[0] in ("body", "cont") and block == "body" and not starts:

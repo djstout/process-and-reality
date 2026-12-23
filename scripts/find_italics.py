@@ -94,7 +94,7 @@ def page_phrases(pdf, text):
                     b[j].startswith(a[i]) or b[j].endswith(a[i]) for i in range(i1, i2))
     phrases, run = [], []
     for (t, s, e), f in zip(toks, tf):
-        if f and not (t.isupper() and len(t) > 1):
+        if f and not (t.isupper() and len(t) > 1) and not re.fullmatch(r"[IVX]+\.?", t.strip()):   # V's strokes lean
             if run and re.search(r"[.;:!?—)(\"“”]|\n\n", joined[run[-1][2]:s]):   # an italic run stops at a sentence
                 phrases.append(run)
                 run = []
@@ -142,7 +142,6 @@ def part_four(text):
         for i, l in enumerate(lines):
             if l.startswith(("#", "{", "<!--")) or not l:
                 continue
-            l = re.sub(r"^(\+ |> )?\*?(Definition|Assumption)\*? (\d+[a-z]?\.)", r"\1*\2 \3*", l)
             out, pos = [], 0
             for m in VARIABLE.finditer(l):
                 before, after = l[:m.start()], l[m.end():]
@@ -153,7 +152,7 @@ def part_four(text):
                     continue
                 if after.startswith(".") and re.search(r"(?:[A-Z][a-z]+|[A-Z]\.|Trans\.|\*)\s$", before):
                     continue                                    # an initial: Sir Thomas L. Heath, R. S.
-                if m.group(1) == "A" and (re.search(r"(^|[.?!:]\s|^[+>] )$", before) or before == "") \
+                if m.group(1) == "A" and (re.search(r"(^|[.?!:]\*?\s|^[+>] )$", before) or before == "") \
                         and ARTICLE_NEXT.match(after) and not after.lstrip().startswith(VERBS):
                     continue
                 if m.group(1) in ("C", "V", "X", "L", "D", "M") and re.match(r"[IVXLCDM]*\b", after) and \
@@ -163,9 +162,9 @@ def part_four(text):
                 pos = m.end()
             lines[i] = "".join(out) + l[pos:]
         parts[k + 1] = "\n".join(lines)
-    text = re.sub(r"\*\s+\*", " ", "".join(parts))
+    text = re.sub(r"\* +\*", " ", "".join(parts))
     # the slant takes a roman capital A for italic now and then: an A opening a sentence before a noun is the article
-    return re.sub(r"(^|[.?!:]\s|^[+>] )\*A\*(?=\s+[‘“]?[a-z])(?!\s+(?:" + "|".join(v.strip() for v in VERBS) + r")\b)",
+    return re.sub(r"(^|[.?!:]\*?\s|^[+>] )\*A\*(?=\s+[‘“]?[a-z])(?!\s+(?:" + "|".join(v.strip() for v in VERBS) + r")\b)",
                   r"\1A", text, flags=re.M)
 
 
@@ -199,7 +198,11 @@ def main():
             rows.append((pdf, ph, "", mark))
         out += [parts[k], body]
     text = "".join(out)
-    text = re.sub(r"\*\s+\*", " ", text)            # two phrases side by side: one
+    text = re.sub(r"\* +\*", " ", text)              # two phrases side by side: one
+    text = re.sub(r"(?<=\w)\*\. \*(?=\w)", ". ", text)     # abbreviations in italic: Trans. Amer. Math. Soc.
+    # the numbered labels: "Definition 3." "Assumption 4." "Category I." are italic, numeral and all
+    text = re.sub(r"^(\+ |> )?\*?(Definition|Assumption|Category)\*? (\d+[a-z]?|[IVX]+)\.(?!\*)", r"\1*\2 \3.*", text,
+                  flags=re.M)
     text = part_four(text)
     OUT.write_text(text, encoding="utf-8")
     LIST.write_text("# Italics found on the scan\n\nBy scripts/find_italics.py from the slant of each word. Mark a wrong "

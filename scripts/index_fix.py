@@ -83,6 +83,7 @@ def main():
         n = int(n)
         if n == 553:
             out += ["", "# Index of Terms", ""]
+        out.append(f"<!-- Page {n} -->")
         if n in PAGE_TEXT:
             out += PAGE_TEXT[n].splitlines()
             continue

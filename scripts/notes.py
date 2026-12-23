@@ -40,7 +40,7 @@ MARKS = {
     210: [("immediacy.’", "immediacy.⟨⟩")],
     215: [('themselves.... \\" 7', "themselves....”⟨⟩")],
     221: [('succession. \\" 10', "succession.”⟨⟩"), ("exist...\nWe", "exist....”⟨⟩\nWe")],
-    226: [("which *” is", "which⟨⟩ is"), ("entire.” *", "entire.”⟨⟩")],
+    226: [("which *” is", "which⟨⟩ is"), ("entire.” * *", "entire.”⟨⟩")],
     234: [('do with;... \\" 1', "do with;...”⟨⟩")],
     236: [('beings:... \\" 2', "beings:...”⟨⟩")],
     318: [("explosion.”", "explosion.⟨⟩"), ("Union. 4", "Union.⟨⟩")],
@@ -55,7 +55,7 @@ MARKS = {
 def candidates(body, numbers):
     """(start, end) of each likely mark in a page's text, in order."""
     found = []
-    for m in re.finditer(rf"(?<=[\w.,;:’”)\]])\s?(\d\s?{SYMBOL}|{SYMBOL}{{1,2}}|\d{{1,2}})(?=[\s.,;:’”)]|$)", body):
+    for m in re.finditer(rf"(?<=[\w.,;:’”)\]])\s?(\d\s?{SYMBOL}|{SYMBOL}(?: ?{SYMBOL})?|\d{{1,2}})(?=[\s.,;:’”)]|$)", body):
         tok = m.group(1)
         if re.fullmatch(rf"\d\s?{SYMBOL}", tok) and int(tok[0] + "0") // 10 not in {n // 10 for n in numbers if n >= 10}:
             continue

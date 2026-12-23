@@ -217,10 +217,10 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 125 | inter se |  |  |
 | 126 | might |  |  |
 | 126 | qua datum |  |  |
-| 128 | Meditation I |  |  |
+| 128 | Meditation |  |  |
 | 129 | similitudinem rerum |  |  |
 | 129 | Meditation |  |  |
-| 130 | Meditation I |  |  |
+| 130 | Meditation |  |  |
 | 130 | res vera |  |  |
 | 130 | Meditation |  |  |
 | 130 | Principles of Philosophy |  |  |
@@ -229,7 +229,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 131 | judicium |  |  |
 | 131 | inspectio |  |  |
 | 131 | realitas objectiva |  |  |
-| 132 | Reply to Objections I |  |  |
+| 132 | Reply to Objections |  |  |
 | 132 | Science and The Modern World |  |  |
 | 134 | is |  |  |
 | 134 | vera causa |  |  |
@@ -238,7 +238,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 138 | for it |  |  |
 | 138 | its |  |  |
 | 138 | become |  |  |
-| 139 | Meditation I |  |  |
+| 139 | Meditation |  |  |
 | 139 | mine |  |  |
 | 139 | with our eyes |  |  |
 | 140 | and |  |  |
@@ -317,7 +317,6 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 163 | S |  | drop |
 | 163 | Sixth Memoir on Quantities |  | keep |
 | 163 | R. S. |  | keep |
-| 165 | V |  |  |
 | 167 | A |  |  |
 | 168 | one |  |  |
 | 168 | many |  |  |
@@ -354,7 +353,6 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 191 | M |  |  |
 | 191 | B, C |  |  |
 | 191 | B, C |  |  |
-| 193 | V |  |  |
 | 193 | the eye is sensible |  |  |
 | 193 | the eye |  |  |
 | 193 | Treatise |  |  |
@@ -507,9 +505,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 225 | the object |  |  |
 | 225 | Essay |  |  |
 | 225 | Treatise |  |  |
-| 225 | V |  |  |
 | 225 | Critique of Pure Reason |  |  |
-| 226 | V |  |  |
 | 226 | Essay Concerning Human Understanding |  |  |
 | 226 | which |  |  |
 | 226 | nothing else but |  |  |
@@ -544,7 +540,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 239 | Math |  |  |
 | 239 | Soc |  |  |
 | 239 | Principia Mathematica |  |  |
-| 239 | 2nd |  |  |
+| 239 | 2nd |  | drop |
 | 240 | how |  |  |
 | 240 | how |  |  |
 | 240 | realization |  |  |
@@ -557,7 +553,6 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 244 | Treatise |  |  |
 | 244 | Essay |  |  |
 | 245 | Scepticism and Animal Faith |  |  |
-| 246 | V |  |  |
 | 249 | Critique of Pure Reason |  |  |
 | 249 | Critique |  |  |
 | 249 | eine materie zur Erkenntniss aus den Sinnen |  |  |
@@ -576,7 +571,6 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 260 | with |  |  |
 | 262 | entire |  |  |
 | 263 | how |  |  |
-| 266 | V |  |  |
 | 266 | how |  |  |
 | 266 | what |  |  |
 | 266 | being |  |  |
@@ -620,7 +614,6 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 282 | scalar |  |  |
 | 282 | vector |  |  |
 | 282 | scalar |  |  |
-| 284 | V |  |  |
 | 292 | B |  |  |
 | 292 | B’s |  |  |
 | 292 | B’s |  |  |
@@ -686,7 +679,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 316 | a |  |  |
 | 316 | b |  |  |
 | 316 | b |  |  |
-| 317 | V We |  |  |
+| 317 | We |  |  |
 | 319 | affectiones substantia |  |  |
 | 320 | the |  |  |
 | 323 | either |  |  |
@@ -700,7 +693,6 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 335 | and |  |  |
 | 336 | A |  |  |
 | 340 | determinate |  |  |
-| 340 | V |  |  |
 | 341 | definiteness |  |  |
 | 341 | objective |  |  |
 | 341 | formal |  |  |
@@ -713,7 +705,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 353 | aim at |  |  |
 | 353 | are aimed at |  |  |
 | 353 | causa sui |  |  |
-| 355 | V Category I |  |  |
+| 355 | Category |  |  |
 | 358 | Category |  |  |
 | 358 | Category |  |  |
 | 359 | B, C |  |  |
@@ -808,7 +800,6 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 398 | The Category of Transmutation |  |  |
 | 398 | either |  |  |
 | 398 | or |  |  |
-| 403 | V |  |  |
 | 403 | Category |  |  |
 | 403 | The Category of Subjective Harmony |  |  |
 | 405 | the |  |  |
@@ -861,7 +852,6 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 423 | morituri te salutamus |  |  |
 | 424 | entertained in the nexus |  |  |
 | 425 | is |  |  |
-| 426 | V |  |  |
 | 432 | Judgment is the presuming things to be so without perceiving it |  |  |
 | 432 | First |  |  |
 | 432 | Secondly |  |  |
@@ -1042,7 +1032,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 473 | Assumption |  |  |
 | 473 | not |  |  |
 | 473 | Assumption |  |  |
-| 474 | In Greek, Book I |  |  |
+| 474 | In Greek, Book |  |  |
 | 474 | Elements |  |  |
 | 474 | existence |  |  |
 | 474 | uniqueness |  |  |
@@ -1083,7 +1073,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 481 | Definition |  |  |
 | 483 | physical |  |  |
 | 483 | conceptual |  |  |
-| 484 | V We |  |  |
+| 484 | We |  | drop |
 | 485 | attributes |  |  |
 | 485 | between |  |  |
 | 485 | within |  |  |
@@ -1184,7 +1174,6 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 516 | reductio ad absurdum |  |  |
 | 516 | either |  |  |
 | 516 | or |  |  |
-| 517 | V |  |  |
 | 517 | physical content |  |  |
 | 517 | A |  |  |
 | 517 | geometrical content |  |  |
@@ -1222,7 +1211,6 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 536 | Metaphysics |  |  |
 | 536 | Metaphysics |  |  |
 | 537 | of |  | drop |
-| 540 | V |  |  |
 | 540 | mere |  |  |
 | 540 | either |  |  |
 | 540 | or |  |  |

@@ -41,3 +41,7 @@ the others are left as printed.
 | 38 | 24 | generaliza-ing | generalizing | broken across lines |
 | 514 | 500 | In-mathematics | In mathematics | a hyphen at the line end |
 | 273 | 259 | justa-position | juxtaposition | broken across lines |
+| 13 | xi | Contents: Part III “The Theory of Prehension” | as printed on the Part’s title page (p. 329): The Theory of Prehensions | the two disagree; the edition follows the title page |
+| 14 | xii | Contents: Corrigenda p. 545 | p. 547, where it is printed | the edition’s Contents gives the page the Corrigenda are on |
+| 294 | 280 | Contents: Part II ch. IX “Propositions” | the chapter head: The Propositions | the two disagree; the edition follows the head |
+| 348 | 334 | Contents: Part III ch. I “Feelings” | the chapter head: The Theory of Feelings | the two disagree; the edition follows the head |
