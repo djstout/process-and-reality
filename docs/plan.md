@@ -61,8 +61,8 @@ PDF page p is leaf p. In the body **PDF page = printed page + 14**.
 
 ## Structure
 
-Five Parts, each opening with an "Abstract" of its chapters' sections. Chapters divided into numbered Sections. Only
-about 40 footnotes (mostly "Cf." references), marked with asterisks and figures. Many italic words and phrases;
+Five Parts, each opening with an "Abstract" of its chapters' sections. Chapters divided into numbered Sections. 112
+footnotes (mostly "Cf." references), numbered through each chapter with superior figures. Many italic words and phrases;
 single quotation marks throughout. Part IV (the theory of extension) uses Greek letters (α, β, γ, δ, μ, ν, π),
 italic letters and subscripts (A₁, B₂, Q₁, M₃); Greek also appears in Part III (the headings (α)–(δ), pp. 397–403),
 p. 51, φύσις (pp. 143–144) and ἴσος (p. 468). Two figures: DIAGRAMS I and II (pp. 450–451, PDF 464–465), to be
@@ -104,3 +104,32 @@ Paid OCR is used only where those readings are not enough. **Outcome: none was n
   writes `proofreading/index.md`. PDF 552 (a short page without a clear gutter) was transcribed from the scan.
 - Contents (PDF 13–14) are not transcribed: the edition makes its own from the headings, checked against them.
 - Misprints of the 1929 printing: `proofreading/book-errors.md`.
+
+### Layout, notes, italics (2026-12-23)
+
+- `scripts/layout.py` lays the reconciled text out from each line's box (`proofreading/geometry.tsv`): headings,
+  paragraphs (an indent, or a short line above), the small type of notes, verse and the two "Note." paragraphs,
+  and the joins over page turns (`+`). A broken word loses its hyphen unless the book prints the compound whole
+  elsewhere, or neither the book nor the word list has it whole; the word list's answers are kept in
+  `proofreading/dictionary.tsv`, so the CI needs no word list. A line in lower case never begins a paragraph; four
+  lines whose boxes mislead (pencil underlining) are pinned in `CARRY_ON`, one in `NEW_PARAGRAPH`. All 51
+  paragraph starts that rest only on a short line above were checked on the scan.
+- `scripts/notes.py`: 112 notes, numbered by chapter, each tied to its mark (marks the readings garble settled on the
+  scan in `MARKS`).
+- `scripts/read_slant.py` and `scripts/find_italics.py`: 1,205 italic phrases from the slant of each word
+  (`proofreading/italics.md`, with `drop`/`keep` marks checked on the scan). The 48 words in the doubtful band
+  (1.02–1.10) were all checked by eye. Rules: roman numerals and W lean but are upright; the labels "Definition 3.",
+  "Assumption 4." and "Category I." are italic whole; Part IV's lettered regions are italic, the article A not.
+- Spelling sweep of the final text against the word list: the suspects among its 456 unknown words checked on the scan; misreadings
+  corrected in `scripts/proofreading.py`, the book's misprints corrected and listed in `book-errors.md`.
+
+## Build (2026-12-23)
+
+- `scripts/build_epub.py` → `build/Process and Reality.epub`: title page, Contents (checked against the printed
+  Contents; three headings differ and the headings are followed), Preface with its sign-off, each Part's title and
+  Abstract, the 25 chapters with their notes, Diagrams I and II (`scripts/figures.py`, `artwork/figures/`), the two
+  indexes with every page number linked (2,724 links), the Corrigenda as printed, About This Edition
+  (`proofreading/about.html`). 548 page markers.
+- `scripts/check_epub.py`: no XML errors, broken links or leftovers. EPUBCheck 5: no messages.
+- `scripts/build_pdf.py`: 545 pages at 6 × 9 in.
+- Cover: Antigravity (`tools/make_cover.py`), references in `build/cover-ref/`; awaiting approval.
