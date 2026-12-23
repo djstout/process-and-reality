@@ -152,7 +152,7 @@ def part_four(text):
                     continue
                 if after.startswith(".") and re.search(r"(?:[A-Z][a-z]+|[A-Z]\.|Trans\.|\*)\s$", before):
                     continue                                    # an initial: Sir Thomas L. Heath, R. S.
-                if m.group(1) == "A" and (re.search(r"(^|[.?!:]\*?\s|^[+>] )$", before) or before == "") \
+                if m.group(1) == "A" and (re.search(r"(^|[.?!:]\*?\s|^[+>] |[“‘(])$", before) or before == "") \
                         and ARTICLE_NEXT.match(after) and not after.lstrip().startswith(VERBS):
                     continue
                 if m.group(1) in ("C", "V", "X", "L", "D", "M") and re.match(r"[IVXLCDM]*\b", after) and \
@@ -164,7 +164,7 @@ def part_four(text):
         parts[k + 1] = "\n".join(lines)
     text = re.sub(r"\* +\*", " ", "".join(parts))
     # the slant takes a roman capital A for italic now and then: an A opening a sentence before a noun is the article
-    return re.sub(r"(^|[.?!:]\*?\s|^[+>] )\*A\*(?=\s+[‘“]?[a-z])(?!\s+(?:" + "|".join(v.strip() for v in VERBS) + r")\b)",
+    return re.sub(r"(^|[.?!:]\*?\s|^[+>] |[“‘(])\*A\*(?=\s+[‘“]?[a-z])(?!\s+(?:" + "|".join(v.strip() for v in VERBS) + r")\b)",
                   r"\1A", text, flags=re.M)
 
 
@@ -185,6 +185,18 @@ def main():
             if mark == "drop":
                 rows.append((pdf, ph, "", "drop"))
                 continue
+            if "⟨" in ph:          # a keep with context: only the part in ⟨⟩ is italic
+                before, inner, after = re.match(r"(.*)⟨(.*)⟩(.*)", ph).groups()
+                hits = [h for h in re.finditer(re.escape(before) + "(" + re.escape(inner) + ")" + re.escape(after), body)]
+                if len(hits) != 1:
+                    rows.append((pdf, ph, f"{len(hits)} found", mark))
+                    missed += 1
+                    continue
+                a, b = hits[0].span(1)
+                body = body[:a] + "*" + body[a:b] + "*" + body[b:]
+                found_n += 1
+                rows.append((pdf, ph, "", mark))
+                continue
             m = phrase_rx(ph).search(body, pos)
             if not m:
                 m = phrase_rx(ph).search(body)
@@ -200,6 +212,7 @@ def main():
     text = "".join(out)
     text = re.sub(r"\* +\*", " ", text)              # two phrases side by side: one
     text = re.sub(r"(?<=\w)\*\. \*(?=\w)", ". ", text)     # abbreviations in italic: Trans. Amer. Math. Soc.
+    text = text.replace("*rēs* verœ", "*rēs verœ*")      # the œ spoils the slant of verœ: the phrase is italic
     # the numbered labels: "Definition 3." "Assumption 4." "Category I." are italic, numeral and all
     text = re.sub(r"^(\+ |> )?\*?(Definition|Assumption|Category)\*? (\d+[a-z]?|[IVX]+)\.(?!\*)", r"\1*\2 \3.*", text,
                   flags=re.M)

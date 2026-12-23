@@ -88,7 +88,6 @@ FIGURE_ALT = {
     "diagrams-2": "Diagrams II: regions A and B that are not connected but are mediately connected by a region C: "
                   "(i) C touching both A and B; (ii) C overlapping both; (iii) A and B inside a larger circle C.",
 }
-FIGURE_TITLE = {"diagrams-1": "Diagrams I", "diagrams-2": "Diagrams II"}
 
 CORRIGENDA = (   # p. 547, as printed: an addition of the author's, not a list of misprints
     '<p class="first"><i>Page {459}</i>—An explanatory paragraph is required at the end of this chapter to make '
@@ -308,8 +307,8 @@ class Notes:
 def figure_html(name, marks):
     path = FIGURE_DIR / f"{name}.jpg"
     w, h = Image.open(path).size
-    return (f'<div class="figure"><p class="figure-title">{marks}{FIGURE_TITLE[name]}</p>'
-            f'<p class="figure-img"><img src="images/{name}.jpg" width="{w}" height="{h}" '
+    # the scan's own title, DIAGRAMS I, is in the picture
+    return (f'<div class="figure"><p class="figure-img">{marks}<img src="images/{name}.jpg" width="{w}" height="{h}" '
             f'alt="{html.escape(FIGURE_ALT[name])}"/></p></div>')
 
 
@@ -323,9 +322,9 @@ def body_html(sec, notes):
             if b[2]:
                 out.append(f'<p class="section-title">{typeset(b[2])}</p>')
             opening = True
-        elif kind == "p" and re.fullmatch(r"(\x03[^\x04]*\x04)*\*[^*]+\*", b[1]):
-            # the italic heads of Part I, ch. II, sect. II: The Category of the Ultimate, ...
-            out.append(f'<h3 class="subheading">{typeset(b[1].replace("*", ""))}</h3>')
+        elif kind == "p" and re.fullmatch(r"(\x03[^\x04]*\x04)*(\([a-z]\) )?\*[^*]+\*", b[1]):
+            # the italic heads: The Category of the Ultimate, ... (Part I, ch. II); (a) The Non-Abstractive Group, ...
+            out.append(f'<h3 class="subheading">{typeset(re.sub(r"\*([^*]+)\*", r"<\1>", b[1])).replace("&lt;", "<i>", 1).replace("&gt;", "</i>", 1)}</h3>')
             opening = False
         elif kind == "p":
             if opening:
@@ -500,7 +499,7 @@ def index_doc(page_file):
                 rows.append(f'<h3 class="idx-letter" id="idx{k}-{c}">{c}</h3>')
             body = html.escape(t, quote=False)
             body = re.sub(r"(?<=\d)-(?=\d)", "–", body)                     # ranges: 454–508
-            body = re.sub(r"(?<![\w.])(\d{1,3}|[vix]{1,4})(?=n?\b)(?![\w.-])", link, body)
+            body = re.sub(r"(?<![\w.])(\d{1,3}|[vix]{1,4})(?=n?(?![\w.-]))", link, body)     # 106n: a note
             rows.append(f'<p class="idx-entry">{marks}{body}</p>')
         out.append(f'<h2 class="idx-part" id="idx{k}">{title}</h2>')
         out.append('<p class="az-bar">' + " ".join(f'<a href="#idx{k}-{c}">{c}</a>' for c in first_letters) + "</p>")

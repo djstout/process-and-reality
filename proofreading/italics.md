@@ -9,6 +9,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 9 | Proceedings of the Aristotelian Society |  |  |
 | 10 | on Truth and Reality |  |  |
 | 10 | ex absurdo |  |  |
+| 10 | is a ⟨res vera⟩ in |  | keep |
 | 11 | stubborn fact |  |  |
 | 11 | Timaeus |  |  |
 | 11 | Commentary on Plato’s Timaeus |  |  |
@@ -67,6 +68,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 51 | reasons |  |  |
 | 51 | Concerning Human Understanding |  |  |
 | 51 | conscious mentality |  |  |
+| 51 | for a ⟨reason⟩ is to |  | keep |
 | 53 | The Category of Subjective Unity |  |  |
 | 53 | The Category of Objective Identity |  |  |
 | 53 | The Category of Objective Diversity |  |  |
@@ -75,6 +77,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 54 | The Category of Transmutation |  |  |
 | 54 | datum |  |  |
 | 54 | The Category of Subjective Harmony |  |  |
+| 54 | some ⟨nexus⟩ containing |  | keep |
 | 55 | The Category of Subjective Intensity |  |  |
 | 55 | relevant |  |  |
 | 55 | immediate |  |  |
@@ -208,6 +211,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 120 | Religion in The Philosophy of |  | drop |
 | 120 | James |  | drop |
 | 120 | Religion in The Philosophy of William James |  | keep |
+| 120 | (⟨res vera⟩) |  | keep |
 | 122 | res vera |  |  |
 | 122 | res vera |  |  |
 | 122 | res vera |  |  |
@@ -692,6 +696,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 335 | is itself |  |  |
 | 335 | and |  |  |
 | 336 | A |  |  |
+| 338 | verb ⟨creare⟩, |  | keep |
 | 340 | determinate |  |  |
 | 341 | definiteness |  |  |
 | 341 | objective |  |  |
@@ -700,6 +705,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 342 | Critique |  |  |
 | 349 | formaliter |  |  |
 | 350 | objectivè |  |  |
+| 350 | the ⟨esse⟩ of |  | keep |
 | 352 | how |  |  |
 | 352 | causa sui |  |  |
 | 353 | aim at |  |  |
@@ -792,6 +798,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 393 | The Category of Conceptual Valuation |  |  |
 | 394 | Category |  |  |
 | 394 | The Category of Conceptual Reversion |  |  |
+| 394 | his ⟨Treatise⟩— |  | keep |
 | 395 | ground of identity |  |  |
 | 395 | Religion in the Making |  |  |
 | 396 | data |  |  |
@@ -885,6 +892,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 449 | S |  |  |
 | 449 | S |  |  |
 | 449 | the |  |  |
+| 449 | which ⟨are⟩; |  | keep |
 | 450 | either |  |  |
 | 450 | or |  |  |
 | 450 | or |  |  |
@@ -1215,3 +1223,4 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 540 | either |  |  |
 | 540 | or |  |  |
 | 541 | and |  |  |
+| 546 | person ⟨now⟩, |  | keep |
