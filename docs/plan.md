@@ -47,14 +47,15 @@ PDF page p is leaf p. In the body **PDF page = printed page + 14**.
 
 | PDF | Printed | Contents |
 |---|---|---|
-| 1–5 | — | cover, endpapers, blanks |
-| 6 | — | title page |
-| 7 | — | copyright (Published October, 1929) |
-| 8–13 | v–x | Preface |
-| 14–15 | xi–xii | Contents |
-| 16 | 1 | Part I title |
+| 1–4 | — | cover, endpapers, blanks |
+| 5 | — | title page |
+| 6 | — | copyright (Published October, 1929) |
+| 7–12 | v–x | Preface |
+| 13–14 | xi–xii | Contents |
+| 15, 16 | 1, 2 | Part I title, blank |
 | 17–547 | 3–533 | text (Parts I–V) |
-| 549–559 | 535–545 | Index of Proper Names; Index of Terms |
+| 549, 550 | 535, 536 | Index half-title, blank |
+| 551–559 | 537–545 | Index of Proper Names; Index of Terms |
 | 561 | 547 | Corrigenda |
 | 562–566 | — | endpapers, date-due slip, cover |
 
