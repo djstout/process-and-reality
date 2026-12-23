@@ -122,6 +122,53 @@ def read_marks():
     return marks
 
 
+PART_FOUR = range(447, 523)
+VARIABLE = re.compile(r"(?<![\w*.’‘])([A-HJ-Z][₀-₉′]*)(?![\w*’]|\.[A-Z])")
+ARTICLE_NEXT = re.compile(r"\s+[‘“]?[a-z]")
+NOT_AFTER = re.compile(r"(?:Part|Ch\.|Chapter|Vol\.|Sect\.|Section|Book|Bk\.|Category|Appendix|Diagrams?|Set)\s*$")
+VERBS = ("is ", "and ", "be ", "or ", "are ", "with ", "has ", "must ", "can ", "cannot ", "includes ", "overlaps ",
+         "will ", "may ", "lies ", "contains ")
+
+
+def part_four(text):
+    """Part IV, on extension: its labels "Definition 3." and "Assumption 4." are italic, numeral and all; and its
+    regions, points and loci named by capitals (A, B₁, M) are italic letters, which lean too little for the slant to
+    find them all."""
+    parts = re.split(r"(<!-- Page \d+ -->)", text)
+    for k in range(1, len(parts), 2):
+        if int(re.search(r"\d+", parts[k]).group()) not in PART_FOUR:
+            continue
+        lines = parts[k + 1].split("\n")
+        for i, l in enumerate(lines):
+            if l.startswith(("#", "{", "<!--")) or not l:
+                continue
+            l = re.sub(r"^(\+ |> )?\*?(Definition|Assumption)\*? (\d+[a-z]?\.)", r"\1*\2 \3*", l)
+            out, pos = [], 0
+            for m in VARIABLE.finditer(l):
+                before, after = l[:m.start()], l[m.end():]
+                # inside an italic phrase already?
+                if before.count("*") % 2:
+                    continue
+                if NOT_AFTER.search(before) or re.search(r"\[\^$", before):
+                    continue
+                if after.startswith(".") and re.search(r"(?:[A-Z][a-z]+|[A-Z]\.|Trans\.|\*)\s$", before):
+                    continue                                    # an initial: Sir Thomas L. Heath, R. S.
+                if m.group(1) == "A" and (re.search(r"(^|[.?!:]\s|^[+>] )$", before) or before == "") \
+                        and ARTICLE_NEXT.match(after) and not after.lstrip().startswith(VERBS):
+                    continue
+                if m.group(1) in ("C", "V", "X", "L", "D", "M") and re.match(r"[IVXLCDM]*\b", after) and \
+                        re.search(r"\b(Ch|Part|Vol)\.?\s+$", before):
+                    continue
+                out.append(l[pos:m.start()] + "*" + m.group(1) + "*")
+                pos = m.end()
+            lines[i] = "".join(out) + l[pos:]
+        parts[k + 1] = "\n".join(lines)
+    text = re.sub(r"\*\s+\*", " ", "".join(parts))
+    # the slant takes a roman capital A for italic now and then: an A opening a sentence before a noun is the article
+    return re.sub(r"(^|[.?!:]\s|^[+>] )\*A\*(?=\s+[‘“]?[a-z])(?!\s+(?:" + "|".join(v.strip() for v in VERBS) + r")\b)",
+                  r"\1A", text, flags=re.M)
+
+
 def main():
     marks = read_marks()
     pages = page_text.load()
@@ -153,6 +200,7 @@ def main():
         out += [parts[k], body]
     text = "".join(out)
     text = re.sub(r"\*\s+\*", " ", text)            # two phrases side by side: one
+    text = part_four(text)
     OUT.write_text(text, encoding="utf-8")
     LIST.write_text("# Italics found on the scan\n\nBy scripts/find_italics.py from the slant of each word. Mark a wrong "
                     "row `drop`, add a missed phrase as `keep`.\n\n| PDF | phrase | found | mark |\n|---|---|---|---|\n"

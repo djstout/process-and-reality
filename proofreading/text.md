@@ -3100,6 +3100,7 @@ A set of diagrams will illustrate the type of relationship meant by ‘connectio
 
 <!-- Page 464 -->
 
+{figure diagrams-1}
 Such diagrams are apt to be misleading: for one reason, because they introduce features as obvious, which it is our business to define in terms of our fundamental notion of ‘connection’; for another reason, because they introduce features which are special to the two-dimensional, spatial extensiveness of a sheet of paper.
 In the three diagrams of Set II, the areas, A and B, are not connected; but they are ‘mediately’ connected by the area C.
 ### Section II
@@ -3108,11 +3109,8 @@ Assumption 1. Connection and mediate connection are both of them symmetrical rel
 
 <!-- Page 465 -->
 
-(ii)
-eet Sene
-(iii)
-ere
-C It is obvious that the part of this assumption which concerns mediate connection can be proved from the terms of the definition. In the subsequent development of definitions and assumptions we shall not draw attention to such instances of the possibility of proof.
+{figure diagrams-2}
+It is obvious that the part of this assumption which concerns mediate connection can be proved from the terms of the definition. In the subsequent development of definitions and assumptions we shall not draw attention to such instances of the possibility of proof.
 Assumption 2. No region is connected with all the other regions; and any two regions are mediately connected.
 Assumption 3. Connection is not transitive; that is to say, if A be connected with B, and B with C, it does not thereby follow that A is connected with C; though in certain cases it does happen that A is connected with C.
 Assumption 4. No region is connected, or mediately connected, with itself.

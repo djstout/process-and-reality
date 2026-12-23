@@ -42,7 +42,9 @@ INDENT = 38            # pixels in from the fitted left edge: a paragraph's firs
 ABSTRACT_PAGES = {17, 71, 72, 73, 74, 75, 345, 346, 347, 445, 446, 525}   # wholly Abstract: from abstracts.md
 PART_PAGES = {15: "I", 69: "II", 343: "III", 443: "IV", 523: "V"}
 FIRST, LAST = 7, 547   # the preface to the last page of text
-SKIP = {13, 14, 16, 70, 344, 444, 524}                                    # contents, blank versos
+SKIP = {13, 14, 16, 70, 344, 444, 524}
+# The figures (scripts/figures.py): PDF page -> (image, how many of the page's first lines are the readings of it)
+FIGURES = {464: ("diagrams-1", 0), 465: ("diagrams-2", 5)}                                    # contents, blank versos
 MARK = r"(?:[*°®•†‡§¶]|\d{1,2})"
 NOTE_START = re.compile(rf"^{MARK}(?:\s+(?=\S)|(?=[A-Z“‘(]))")
 
@@ -244,6 +246,11 @@ def main():
             k = next(i for i, l in enumerate(lines) if re.fullmatch(r"CHAPTER [IVXL]+", l.strip()))
             flush()
             out.append("{abstract}")
+            lines = [""] * k + lines[k:]
+        if p in FIGURES:
+            name, k = FIGURES[p]
+            flush()
+            out.append("{figure " + name + "}")
             lines = [""] * k + lines[k:]
         first_on_page = True
         for kind, l, x, ind, ends in classify(p, lines, g):
