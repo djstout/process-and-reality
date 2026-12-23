@@ -63,14 +63,16 @@ PDF page p is leaf p. In the body **PDF page = printed page + 14**.
 
 Five Parts, each opening with an "Abstract" of its chapters' sections. Chapters divided into numbered Sections. Only
 about 40 footnotes (mostly "Cf." references), marked with asterisks and figures. Many italic words and phrases;
-single quotation marks throughout. Part IV (the theory of extension) uses lettered conditions and a few symbols but no
-figures or tables.
+single quotation marks throughout. Part IV (the theory of extension) uses Greek letters (α, β, γ, δ, μ, ν, π),
+italic letters and subscripts (A₁, B₂, Q₁, M₃); Greek also appears in Part III (the headings (α)–(δ), pp. 397–403),
+p. 51, φύσις (pp. 143–144) and ἴσος (p. 468). Two figures: DIAGRAMS I and II (pp. 450–451, PDF 464–465), to be
+cropped as images. No tables.
 
 ## OCR
 
 ScanRead.AI bills per page. To use as few pages as possible, every page is first read twice for free: the Archive's
 OCR (`proofreading/readings/ia/`) and Apple Vision (`proofreading/readings/vision/`, from `scripts/read_scan.py`).
-Paid OCR is used only where those readings are not enough (see the OCR section below once decided).
+Paid OCR is used only where those readings are not enough. **Outcome: none was needed** (see below).
 
 ### Free readings (2026-12-23)
 
@@ -82,3 +84,23 @@ Paid OCR is used only where those readings are not enough (see the OCR section b
 - `scripts/vote.py`: of 3,385 places where the scan's two readings disagree, 2,832 are settled by majority of the eight
   readings; 553 stay open on 238 pages (`proofreading/vote.md`), mostly quotation marks, roman numerals and note
   marks, where the seven Archive OCRs share one engine's habits. Those are settled on the scan.
+
+### How the text was settled (2026-12-23)
+
+- `scripts/reconcile.py` votes the eight readings token by token; a passage is settled at four votes and twice the
+  runner-up, else by a decision made on the scan (`scripts/settled.py`, about 200), a rule (note mark, roman
+  numeral) or the book's own vocabulary. Every passage of the running text is now settled
+  (`proofreading/reconciled.md`); the two diagram labels on PDF 465 stay open (the diagrams will be images).
+- `scripts/proofreading.py` (applied by `scripts/text.py`): 40 corrections checked on the scan where all eight
+  readings agree on a wrong reading — Greek letters and subscripts, the italic *l* read as 1 or J.
+- Abstracts (PDF 17–18, 71–76, 345–348, 445–447, 525): `scripts/abstracts_draft.py` takes Vision's line structure
+  and the vote's words; `scripts/abstracts_fix.py` applies the fixes checked on the scan, one entry to a line, with
+  italics, into `proofreading/abstracts.md`. On PDF 18, 76, 348 and 447 the chapter text that follows the Abstract
+  comes from the reconciled text.
+- Indexes (PDF 551–559): `scripts/index_draft.py` rebuilds each column from the hOCR's word boxes (the Archive's OCR
+  runs lines across the gutter) and lays the vote's words over them; `scripts/index_support.py` counts how many of
+  the eight readings carry each line (782 of 830 lines have four or more); the 48 weaker lines, the 104 short
+  lines and the parser's complaints (`scripts/index_check.py`) were checked on the scan; `scripts/index_fix.py`
+  writes `proofreading/index.md`. PDF 552 (a short page without a clear gutter) was transcribed from the scan.
+- Contents (PDF 13–14) are not transcribed: the edition makes its own from the headings, checked against them.
+- Misprints of the 1929 printing: `proofreading/book-errors.md`.

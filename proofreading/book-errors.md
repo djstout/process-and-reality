@@ -12,3 +12,4 @@ the others are left as printed.
 | 347 | 333 | Functon | Function | Abstract, Part III, ch. IV, § VI |
 | 348 | 334 | In Suspense Form … Incompatibility, In Suspense Form … Compatibility | as printed | Abstract, Part III, ch. V, § V: the second should probably read 'No-Form'; not an obvious typo |
 | 480 | 466 | Definition 6. (twice) | as printed | Part IV: the numbering runs 5, 6, 6, 7, 8 |
+| 555 | 541 | Imagination, 26 175 | 26, 175 | Index of Terms: comma missing |
