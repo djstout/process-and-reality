@@ -13,3 +13,10 @@ the others are left as printed.
 | 348 | 334 | In Suspense Form … Incompatibility, In Suspense Form … Compatibility | as printed | Abstract, Part III, ch. V, § V: the second should probably read 'No-Form'; not an obvious typo |
 | 480 | 466 | Definition 6. (twice) | as printed | Part IV: the numbering runs 5, 6, 6, 7, 8 |
 | 555 | 541 | Imagination, 26 175 | 26, 175 | Index of Terms: comma missing |
+| 302 | 288 | SECTION VI | SECTION II | Part II, Ch. IX: the second section misnumbered (its Abstract and the sequence I, II, III) |
+| 25 | 11 | (no heading) | left as printed | Part I, Ch. I: no SECTION III heading is printed; the Abstract lists a Section III ("Rationalism and Dogmatism") |
+| 533 | 519 | (no heading) | left as printed | Part V, Ch. II begins without SECTION I, unlike every other chapter |
+| 249 | 235 | Sinnlickkert | Sinnlichkeit | Note 6 of Part II, Ch. VI, quoting Kant |
+| 522 | 508 | basie | basic | Note 3 of Part IV, Ch. V |
+| 163 | 149 | Sixth Memoir on Quantities | as printed | Note 13 of Part II, Ch. III: Cayley's paper is "A Sixth Memoir upon Quantics"; the note on p. 505 has "Quantics" |
+| 20 | 6 | Philosopners | Philosophers | Part I, Ch. I, § II: first word |

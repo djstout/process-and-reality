@@ -356,11 +356,16 @@ def join(toks):
 
 
 def main():
-    report, chunks = [], []
+    report, chunks, geometry = [], [], ["pdf\tline\tx0\ty0\tx1\ty1\tsize"]
     for pdf in PAGES:
         ls = page(pdf, report)
         chunks.append(f"<!-- Page {pdf} -->\n\n" + "\n".join(join(t) for t, _ in ls) + "\n\n---\n")
+        for i, (_, home) in enumerate(ls):
+            if home:
+                geometry.append("\t".join(map(str, (pdf, i, *home[1], home[2]))))
     (ROOT / "proofreading" / "reconciled.md").write_text("\n".join(chunks), encoding="utf-8")
+    # where each line of reconciled.md was printed: the box and type size (x_size) of the hOCR line it came from
+    (ROOT / "proofreading" / "geometry.tsv").write_text("\n".join(geometry) + "\n", encoding="utf-8")
     rows = ["# Passages the vote leaves open", "",
             "Each is decided on the scan and recorded in scripts/settled.py as (PDF page, base reading): chosen reading.", "",
             "| PDF:line | p. | base (Archive OCR of the scan) | Vision | votes |", "|---|---|---|---|---|"]
