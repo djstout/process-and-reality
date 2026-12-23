@@ -91,6 +91,16 @@ def heading(line, nxt):
     return None
 
 
+def is_small(rows, j):
+    """A line read in the smaller type is set in it only if its height and its distance from a neighbour fit too:
+    the readings' size is unreliable for short lines and for boxes they merged or split."""
+    x, l = rows[j][2], rows[j][1]
+    if not 40 <= x[3] - x[1] <= 75 or len(l.strip()) < 12:
+        return False
+    pitches = [abs(x[1] - rows[k][2][1]) for k in (j - 1, j + 1) if 0 <= k < len(rows) and rows[k][2]]
+    return any(50 <= d <= 72 for d in pitches)
+
+
 def classify(p, lines, g):
     """[(kind, text, line geometry)] for a page; kinds: part, chapter, title, section, body, small, note."""
     rows = [(i, l, g.get((p, i))) for i, l in enumerate(lines)]
@@ -131,7 +141,7 @@ def classify(p, lines, g):
             continue
         if j >= notes_from:
             kind = "note"
-        elif x and x[4] < SMALL:
+        elif x and x[4] < SMALL and is_small(rows, j):
             kind = "small"
         else:
             kind = "body"
@@ -144,7 +154,14 @@ def classify(p, lines, g):
         prev_line, prev_short = l, short
         out.append((kind, l, x, ind, ends))
         prev = kind
-    return [o if len(o) == 5 else (*o, 0, False) for o in out]
+    out = [o if len(o) == 5 else (*o, 0, False) for o in out]
+    # verse: its first line stands at the body's spacing from the text above, so the test misses it; a short line set in
+    # just above a line of the smaller type belongs to it
+    for j in range(len(out) - 2, -1, -1):
+        k, l, x, ind, ends = out[j]
+        if k == "body" and out[j + 1][0] == "small" and x and (ind > INDENT or x[4] < SMALL) and (right - x[2] > SHORT or ind > 100):
+            out[j] = ("small", l, x, ind, ends)
+    return out
 
 
 def unbroken_words(pages):

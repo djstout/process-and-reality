@@ -83,4 +83,5 @@ PROOFREADING = [
     (268, 'solidarity of rés vere.', 'solidarity of rēs verœ.'),
     (268, 'concrescence of rés vere.', 'concrescence of rēs verœ.'),
     (387, 'as Até,', 'as Atè,'),
+    (160, "time and’ place", "time and place"),
 ]
