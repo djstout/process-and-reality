@@ -131,5 +131,5 @@ Paid OCR is used only where those readings are not enough. **Outcome: none was n
   indexes with every page number linked (2,724 links), the Corrigenda as printed, About This Edition
   (`proofreading/about.html`). 548 page markers.
 - `scripts/check_epub.py`: no XML errors, broken links or leftovers. EPUBCheck 5: no messages.
-- `scripts/build_pdf.py`: 545 pages at 6 × 9 in.
-- Cover: Antigravity (`tools/make_cover.py`), references in `build/cover-ref/`; awaiting approval.
+- `scripts/build_pdf.py`: 547 pages at 6 × 9 in.
+- Cover: Antigravity (`tools/make_cover.py`), references in `build/cover-ref/` (the scan's cloth and title page); awaiting approval.

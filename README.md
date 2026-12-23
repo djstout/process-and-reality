@@ -36,7 +36,7 @@ from a scan, so you can read it comfortably on a phone or e-reader, or print it.
 | File | Description |
 |---|---|
 | [**EPUB**](https://github.com/djstout/process-and-reality/releases/latest/download/Process.and.Reality.epub) | For a phone, tablet or e-reader: Apple Books, KOReader, Kobo, Moon+ Reader, ReadEra, Thorium and others. This is the edition at its best: the notes pop up, and every page number in the indexes is a link. |
-| [**PDF**](https://github.com/djstout/process-and-reality/releases/latest/download/Process.and.Reality.pdf) | For a computer, or for printing: 545 pages at 6 × 9 inches, with every link working. |
+| [**PDF**](https://github.com/djstout/process-and-reality/releases/latest/download/Process.and.Reality.pdf) | For a computer, or for printing: 547 pages at 6 × 9 inches, with every link working. |
 
 ### The original book
 
