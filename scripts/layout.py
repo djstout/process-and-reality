@@ -165,17 +165,42 @@ def classify(p, lines, g):
 
 
 def unbroken_words(pages):
-    return {w.lower() for x in pages.values() for w in re.findall(r"(?<![-\w’])[A-Za-zÀ-žāēīōū]+(?![-\w’])", x)}
+    """The words the book prints whole, and the compounds it prints with a hyphen within a line."""
+    whole = {w.lower() for x in pages.values() for w in re.findall(r"(?<![-\w’])[A-Za-zÀ-žāēīōū]+(?![-\w’])", x)}
+    compounds = {c.lower() for x in pages.values() for c in re.findall(r"[A-Za-zÀ-žāēīōū]+-[A-Za-zÀ-žāēīōū]+", x)}
+    return whole, compounds
+
+
+_DICT = None
+SUFFIXES = ("s", "es", "ed", "d", "ing", "ly", "al", "ally", "ness", "ity", "ities", "ism", "ist", "ists", "ion", "ions",
+            "ive", "ively", "ies", "ied", "er", "ers", "ment", "ments", "ical", "ically", "ize", "izes", "ized", "ization",
+            "able", "ability", "ibility", "ous", "ously")
+
+
+def in_dictionary(w):
+    """The system's word list, with the common endings."""
+    global _DICT
+    if _DICT is None:
+        _DICT = {x.strip().lower() for x in open("/usr/share/dict/words", encoding="utf-8")}
+    if w in _DICT or w.replace("our", "or") in _DICT or w.replace("ll", "l") in _DICT:   # British spellings
+        return True
+    return any(w.endswith(x) and (w[:-len(x)] in _DICT or w[:-len(x)] + "e" in _DICT or w[:-len(x)] + "y" in _DICT)
+               for x in SUFFIXES)
 
 
 def join_lines(a, b, words):
+    """Join a printed line to the next; a word broken at the line end loses its hyphen unless the book prints it
+    with one within a line (co-ordination), or neither the book nor the dictionary has it whole."""
     if not a:
         return b
     if a.endswith("-") and not a.endswith("--"):
+        whole, compounds = words
         m1 = re.search(r"([A-Za-zÀ-žāēīōū]+)-$", a)
         m2 = re.match(r"([A-Za-zÀ-žāēīōū]+)", b)
-        if m1 and m2 and (m1.group(1) + m2.group(1)).lower() in words:
-            return a[:-1] + b
+        if m1 and m2:
+            w1, w2 = m1.group(1).lower(), m2.group(1).lower()
+            if f"{w1}-{w2}" not in compounds and (w1 + w2 in whole or in_dictionary(w1 + w2)):
+                return a[:-1] + b
         return a + b
     if a.endswith("—"):
         return a + b
@@ -227,7 +252,7 @@ def main():
                 flush()
                 pending_title = None
                 if kind == "part":
-                    pending_title = ("#", l.title())
+                    pending_title = ("#", "Part " + l.split()[1])
                 elif kind == "chapter":
                     pending_title = ("##", "Chapter " + l.split()[1])
                 elif kind == "section":

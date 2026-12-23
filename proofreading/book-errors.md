@@ -20,3 +20,24 @@ the others are left as printed.
 | 522 | 508 | basie | basic | Note 3 of Part IV, Ch. V |
 | 163 | 149 | Sixth Memoir on Quantities | as printed | Note 13 of Part II, Ch. III: Cayley's paper is "A Sixth Memoir upon Quantics"; the note on p. 505 has "Quantics" |
 | 20 | 6 | Philosopners | Philosophers | Part I, Ch. I, § II: first word |
+| 249 | 235 | Anschanungen | Anschauungen | spelling |
+| 268 | 254 | concresence | concrescence | spelling |
+| 286 | 272 | conjectually | conjecturally | spelling |
+| 127 | 113 | epistomological | epistemological | spelling |
+| 132 | 118 | exemplication | exemplification | spelling |
+| 370 | 356 | iself | itself | spelling |
+| 340 | 326 | mascroscopic | macroscopic | spelling |
+| 341 | 327 | mascroscopic | macroscopic | spelling |
+| 109 | 95 | physcial | physical | spelling |
+| 290 | 276 | precipient | percipient | spelling |
+| 201 | 187 | residium | residuum | spelling |
+| 133 | 119 | synonomously | synonymously | spelling |
+| 454 | 440 | Lajuna’s | Laguna’s | spelling |
+| 249 | 235 | Transcendal Analytic | Transcendental Analytic | spelling |
+| 250 | 236 | Transcendal Logic | Transcendental Logic | spelling |
+| 43 | 29 | Monodology | Monadology | spelling |
+| 54, 61, 398 | 40, 47, 384 | Monodology | Monadology | as on p. 29: printed so four times |
+| 176 | 162 | intersticial | as printed | an old spelling |
+| 38 | 24 | generaliza-ing | generalizing | broken across lines |
+| 514 | 500 | In-mathematics | In mathematics | a hyphen at the line end |
+| 273 | 259 | justa-position | juxtaposition | broken across lines |
