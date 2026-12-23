@@ -1,0 +1,38 @@
+PLAT EOCE 463
+The characteristics of an ovate class will be divided
+into two groups: (a) the group of non-abstractive condi-
+tions, and (b) the group of abstractive conditions.
+Definition 1. A class of regions is called ‘ovate,’ when
+it satisfies the conditions belonging to the two following
+groups, (a) and (b):
+(a) The Non-Abstractive Group
+(i) Any two overlapping regions of the ovate class
+have a unique intersect which also belongs to that ovate
+class.
+(ii) Any region, not a member of the ovate class, over-
+laps some members of that class with ‘multiple intersec-
+tion’ (cf. Def. 6 of previous chapter).
+(111) Any member of the ovate class overlaps some
+regions, not of that class, with multiple intersection.
+(iv) Any pair of members of the ovate class, which are
+externally connected, have their surfaces touching either
+in a ‘complete locus’ of points (ef. Ch. III, Def. 23 and
+Ass. 33), or in a single point.
+(v) Any region, not belonging to the ovate class, is
+externally connected with some member of that class so
+that their surfaces touch in a set of points which does
+not form a ‘complete locus.’
+(vi) Any member of the ovate class is externally con-
+nected with some region not of that class so that their
+surfaces touch in a set of pomts which does not form a
+‘complete locus.’
+(vii) Any finite number of regions are jointly included
+in some member of the ovate class.
+(vil) If A and B be members of the ovate class, and
+A include B, then there are members of the class which
+include B and are included in A.
+(ix) There are dissections (cf. Def. 4 of the previous
+chapter) of every member of the ovate class, which con-
+sist wholly of members of that class; and there are dis-
+sections consisting wholly or partly of members not
+belonging to that class.

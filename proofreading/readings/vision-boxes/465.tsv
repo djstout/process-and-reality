@@ -1,0 +1,20 @@
+0.1709 0.0494 0.6836 0.0655	EXTENSIVE CONNECTION
+0.3487 0.0973 0.5127 0.1090	DIAGRAMS II
+0.7806 0.0480 0.8245 0.0640	451
+0.2448 0.1235 0.2818 0.1410	(i)
+0.6628 0.1221 0.7067 0.1410	(ii)
+0.4758 0.2616 0.5450 0.2805	(iii)
+0.0670 0.6003 0.8222 0.6207	It is obvious that the part of this assumption which
+0.0370 0.6221 0.8245 0.6425	concerns mediate connection can be proved from the
+0.0346 0.6438 0.8268 0.6642	terms of the definition. In the subsequent development
+0.0346 0.6656 0.8268 0.6860	of definitions and assumptions we shall not draw atten-
+0.0346 0.6860 0.7229 0.7078	tion to such instances of the possibility of proof.
+0.0670 0.7077 0.8245 0.7297	Assumption 2. No region is connected with all the
+0.0346 0.7311 0.8222 0.7515	other regions; and any two regions are mediately
+0.0345 0.7526 0.1802 0.7721	connected.
+0.0670 0.7732 0.8222 0.7966	Assumption 3. Connection is not transitive; that is to
+0.0346 0.7950 0.8245 0.8184	say, if A be connected with B, and B with C, it does not
+0.0346 0.8167 0.8245 0.8372	thereby follow that A is connected with C; though in cer-
+0.0346 0.8387 0.7806 0.8605	tain cases it does happen that A is connected with C.
+0.0647 0.8605 0.8222 0.8837	Assumption 4. No region is connected, or mediately
+0.0341 0.8794 0.3490 0.9066	connected, with itself.

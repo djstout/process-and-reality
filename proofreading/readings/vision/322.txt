@@ -1,0 +1,40 @@
+308 †
+PROCESS AND REALITY
+statistical probability depends, breaks down when the
+cardinal numbers are infinite.
+Fourthly, the method of 'sampling' professes to evade
+two objections. One oi them is the breakdown, men-
+tioned above, when the number of cases in the 'ground'
+is infinite. The other objection, thus evaded, is that in
+practice the case in question is novel and does not belong
+to the 'ground' which is in fact examined. According to
+this second objection, unless there is some further evi-
+dence, the statistical state of the 'ground' is bogus evi-
+dence as to the probability of the case in question. To
+sum up: The method of sampling professes to overcome,
+(i) the difficulty arising from the infinity of the ground;
+and (ii) that arising from the novelty of the case in
+question, whereby it does not belong to the ground exam-
+ined. In the discussion it must be remembered that we
+are considering that ultimate ground which must not
+require any appeal to probability beyond itself. Thus
+the statistical facts as to the ground, must be 'given' and
+not merely 'probable?
+(i) When we have infinite 'ground,' containing an infi-
+nite number of favourable cases and an infinite number
+of unfavourable cases, 'random' sampling can give no
+help towards the establishment of statistical probability;
+for one reason because no such notion of ratios can apply
+to these infinities; and for another reason, no sample is
+'random'; it has only followed a complex method. A
+finite number of samples each following some method of
+its own, however complex each method may be, will
+give a statistical result entirely dependent upon those
+methods. In so far as repetitions of so-called random
+samplings give concordant results, the only conclusion
+to be drawn is that there is a relevant, though concealed,
+analogy between the 'random' methods. Thus a finite
+'ground' is essential for statistical probability. It must
+be understood that this argument implies no criticism
+on a properly interpreted method of sampling applied
+to a finite 'ground.'

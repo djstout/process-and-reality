@@ -1,0 +1,20 @@
+EXTENSIVE CONNECTION
+DIAGRAMS II
+451
+(i)
+(ii)
+(iii)
+It is obvious that the part of this assumption which
+concerns mediate connection can be proved from the
+terms of the definition. In the subsequent development
+of definitions and assumptions we shall not draw atten-
+tion to such instances of the possibility of proof.
+Assumption 2. No region is connected with all the
+other regions; and any two regions are mediately
+connected.
+Assumption 3. Connection is not transitive; that is to
+say, if A be connected with B, and B with C, it does not
+thereby follow that A is connected with C; though in cer-
+tain cases it does happen that A is connected with C.
+Assumption 4. No region is connected, or mediately
+connected, with itself.

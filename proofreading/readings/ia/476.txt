@@ -1,0 +1,39 @@
+462 PROCESS AND REALITY
+classical theory can be remedied. Straight lines will be
+defined in terms of the extensive notions, developed in
+the preceding chapter; and the uniqueness of the straight
+line joining two points will be proved to follow from the
+terms of the definition.
+A class of ‘oval’ regions must first be defined. Now
+the only weapon which we have for this definition is the
+notion of regions which overlap with a unique intersect
+(cf. Def. 6 of previous chapter). It is evidently a prop-'
+erty of a pair of ovals that they can only overlap with a
+unique intersect. But it is equally evident that some
+regions which are not ovals also overlap with a unique
+intersect. However the class of ovals has the property
+that any region, not a member of it, intersects some ovals
+with multiple intersects. Also sub-sets of ovals can be
+found satisfying various conditions.
+Thus we proceed to define a class whose regions shall
+have those relations to each other, and to other regions,
+which we ascribe to the class of ovals. In other words
+we cannot define a single oval, but we can define a class
+of ovals. Such a class will be called ‘ovate.’ The defini-
+tion of an ovate class proceeds by enumerating all those
+peculiar properties possessed by individual members of
+the class, or by sub-sets of members of the class. It will
+be found in the course of this enumeration that an exten-
+sive continuum which possesses an ovate class is dimen-
+sional in respect to that class. Thus existence of straight
+lines in an extensive continuum is bound up with the
+dimensional character of the continuum; and both char-
+acteristics are relative to a particular ovate class of
+regions in the continuum. It seems probable that an
+extensive continuum will possess only one ovate class.
+But I have not succeeded in proving that property; nor
+is it necessary for the argument.
+A preliminary definition is convenient:
+Definition 0.1. An ‘ovate abstractive set’ is an abstrac-
+tive set whose members all belong to the complete ovate
+class under consideration.

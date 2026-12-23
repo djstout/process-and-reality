@@ -1,0 +1,43 @@
+0.2979 0.0523 0.6028 0.0698	MEASUREMENT
+0.8014 0.0523 0.8499 0.0683	505
+0.0577 0.0856 0.8476 0.1061	the definition in Chapter III. Also the axioms secure
+0.0576 0.1059 0.8477 0.1299	that any straight line passing through two points in a
+0.0576 0.1278 0.8478 0.1529	plane, itself is wholly incident in that plane. Also it
+0.0554 0.1512 0.8499 0.1716	follows from the definition of a plane that a line l and a
+0.0554 0.1744 0.6120 0.1963	point P, not incident in l, are coplanar.
+0.0878 0.1962 0.8499 0.2151	The distinction between the three geometrical theories
+0.0577 0.2194 0.8476 0.2398	can now be explained by the ald of such a triplet, a poınt
+0.0600 0.2412 0.8453 0.2616	P, a line l not passing through f, and the plane n in which
+0.0577 0.2602 0.8476 0.2806	P and l are both incident. Consider all the lines through
+0.0577 0.2819 0.8499 0.3038	P and incident in the plane n. Then in the Elliptic Geo-
+0.0554 0.3037 0.8499 0.3256	metrical Theory, all these lines intersect the line l; in the
+0.0576 0.3231 0.8501 0.3510	Euclidean Geometrical Theory, all these lines intersect
+0.0577 0.3488 0.8476 0.3706	the line l, with the exception of one and only one line
+0.0577 0.3692 0.8499 0.3910	the unique parallel to l through P; in the Hyperbolic
+0.0600 0.3910 0.8522 0.4128	Geometrical Theory the lines through P in the plane
+0.0575 0.4106 0.8524 0.4381	are divisible into two classes, one class consisting of the
+0.0577 0.4345 0.8522 0.4579	lines intersecting 1, the other class consisting of the lines
+0.0574 0.4503 0.8524 0.4822	not intersecting 1, and each class with an infinite number
+0.0577 0.4796 0.8522 0.5000	of members. Then it has been shown by Cayley and von
+0.0576 0.4981 0.8523 0.5240	Staudt * that the congruence of segments and the numeri-
+0.0577 0.5233 0.8522 0.5422	cal measures of the distances involved are definable. The
+0.0577 0.5451 0.8522 0.5655	simplest case is that of Euclidean Geometry. In that
+0.0577 0.5654 0.8522 0.5873	case the basic fact is that the opposite sides of parallelo-
+0.0577 0.5886 0.8499 0.6090	grams are equal. A further complication is required to
+0.0600 0.6104 0.8522 0.6308	define congruence between segments which are not paral-
+0.0554 0.6321 0.8522 0.6526	lel. But it would serve no purpose to enter into the
+0.0600 0.6541 0.7483 0.6746	detailed solutions of this mathematical problem.
+0.0901 0.6759 0.8522 0.6963	But the illustration afforded by the particular case of
+0.0600 0.6962 0.8522 0.7181	the congruence of the opposite sides of parallelograms,
+0.0600 0.7180 0.8522 0.7398	enables the general principle underlying the notion of
+0.0600 0.7398 0.8522 0.7616	congruence to be explained. Two segments are congru-
+0.0576 0.7597 0.8500 0.7856	ent when there is a certain analogy between their func-
+0.0600 0.7833 0.8499 0.8067	tions in a systematic pattern of straight lines, which
+0.0574 0.8041 0.3746 0.8257	includes both of them.
+0.0924 0.8270 0.8522 0.8488	The definition of this analogy is the definition of con-
+0.0806 0.8648 0.8500 0.8864	1 Cf. Cayley's Sixth Memoir On Quantics, Trans. R. S. 1859; Von
+0.0600 0.8793 0.2841 0.8953	Staudt's Geometrie
+0.2979 0.8823 0.5566 0.8997	der Lage, 1847; and
+0.5635 0.8823 0.7229 0.8983	Beiträge zur
+0.7366 0.8820 0.8500 0.8970	Geometrie
+0.0600 0.8952 0.2287 0.9130	der Lage, 1856.

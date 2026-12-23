@@ -1,0 +1,39 @@
+458
+PROCESS AND REALITY
+by straight lines. The whole theory of geometry depends
+upon the discovery of conditions which correspond to
+one, and only one, prime geometrical element. The
+Greeks, with their usual fortunate intuition, chanced
+upon such conditions in their notions of straight lines
+and planes. There is every reason, however, to believe
+that, in other epochs, widely different types of conditions
+with this propertymay be important—perhaps even in
+this epoch. The discovery of them is obviously of the
+first importance. It is possible that the modern Einstein-
+ian reconstruction of physics is best conceived as the dis-
+covery of the interweaving in nature of different types
+of such conditions.
+SECTION IV
+Definition 21. A point is said to be 'situated' in a
+region, when the region is a member of one of the punc-
+tual abstractive sets which compose that point.
+Assumption 28. If a point be situated in a region, the
+regions, sufficiently far down the convergent tails of the
+various abstractive sets composing that point, are
+included in that region non-tangentially.
+Definition 22. A point is said to be situated in the 'sur-
+face' of a region, when all the regions in which it
+is situated overlap that region but are not included
+in it.
+Definition 23. A 'complete locus' is a set of points
+which compose either (i) all the points situated in a
+region, or (ii) all the points situated in the surface of a
+region, or (iii) all the points incident in a geometrical
+element.
+A 'locus' always means a 'locus of points.'
+Definition 24. When a complete locus consists of all
+the points situated in a region, it is called the 'volume' of
+that region; when a complete locus consists of all the
+points in the surface of a region, the locus itself is called
+the 'surface' of that region; when a complete locus con-
+sists of all the points incident in a segment between end-

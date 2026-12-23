@@ -1,0 +1,38 @@
+MEASUREMENT 503
+it is not philosophy to vacillate from one point of view
+to the other.
+SECTION V
+Finally, meaning of ‘congruence’ as a relation between
+two geometrical elements in a strain-locus must be con-
+sidered. It will be sufficient to consider this meaning in
+reference to two segments of straight lines, and to treat
+all other meanings as derivative from this.
+A strain-locus is defined by the ‘projectors’ which pene-
+trate any one finite region within it. Such a locus is a
+systematic whole, independently of the actualities which
+may atomize it. In this it is to be distinguished from a
+‘duration’ which does depend on its physical content. A
+strain-locus depends merely upon its geometrical content.
+This geometrical content is expressed by any adequate
+set of ‘axioms’ from which the systematic inter-connec-
+tions of its included straight lines and points can be
+deduced. This conclusion requires the systematic uni-
+formity of the geometry of a strain-locus, but refers to
+further empirical observation for the discovery of the
+particular character of this uniform system. For example,
+the question as to whether a complete straight line be a
+‘closed’ serial locus of points or an ‘open’ serial locus, is
+entirely a question for such discovery. The only decision
+is to be found by comparing the rival theories in respect
+to their power of elucidating observed facts.
+The only relevant properties of straight lines are (1)
+their completeness, (11) their inclusion of points, (111)
+their unique definition by any pair of included points,
+(iv) their possibility of mutual intersection in a single
+point. The additional axioms which express the sys-
+tematic geometrical theory must not have reference to
+length or to congruence. For these notions are to be
+derived from the theory. Thus the axioms must have
+exclusive reference to the intersection of straight lines,
+and to their inclusion or exclusion of points indicated by
+the intersections of other lines. Such sets of axioms are

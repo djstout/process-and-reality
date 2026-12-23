@@ -1,0 +1,38 @@
+454
+PROCESS AND REALITY
+regions which are externally connected with both
+A and B.
+Definition 9. A region B is 'non-tangentially' included
+in a region A when (i) B is included in A, and (ii) there
+is no third region which is externally connected with both
+A and B.
+The possibility, at this stage, of the three definitions 7,
+8, and 9, constitutes the advantage to be gained by start-
+ing from Professor de Laguna's notion of 'extensive con-
+nection' Non-tangential inclusion is illustrated by dia-
+gram (i) of the first set; and the two cases—as yet undis-
+criminatedof tangential inclusion are illustratedby
+diagrams (ii) and (iii).
+SECTION III
+Definition 10. A set of regions is called an 'abstractive
+set,' when (i) any two members of the set are such that
+one of them includes the other non-tangentially,
+(ii) there is no region included in every member of
+the set.
+This definition practically limits abstractive sets to
+those sets which were termed 'simple abstractive sets' in
+my Principles of Natural Knowledge (paragraph 37.6).
+Since every region includes other regions, and since the
+relation of inclusion is transitive, it is evident that every
+abstractive set must be composed of an infinite number
+of members.
+By reference to the particular case of three-dimen-
+sioned space, we see that abstractive sets can have differ-
+ent types of convergence. For in this case, an abstractive
+set can converge either to a point, or to a line, or to an
+area. But it is to be noted that we have not defined
+either points, or lines, or areas; and that we propose to
+detine them in terms of abstractive sets. Thus we must
+define the various types of abstractive sets without ref-
+erence to the notions, point, line, area.
+Definition 11. An abstractive set a is said to 'cover' an

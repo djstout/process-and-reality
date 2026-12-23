@@ -1,0 +1,39 @@
+THE PROPOSITIONS 307 f
+Apart from some such ultimate ‘ground,’ the statisti-
+cal theory, viewed as an ultimate explanation for all our
+uses of the notion of ‘probability,’ must inevitably fail.
+This failure arises by reason of the complete arbitrari-
+ness of the ultimate ‘ground’ upon which the whole esti-
+mate of probability finally rests.
+Secondly, the primary requisite for a ‘ground’ suitable
+for statistical probability seems itself to appeal to prob-
+ability. The members of the class, called the ‘ground,’
+must themselves be ‘cases of equal probability,’ some
+favourable and some unfavourable, with the possibility
+of the limiting types of ‘ground’ in which all members
+are favourable, or all members are unfavourable. The
+proposition in question, whose probability is to be esti-
+mated, must be known to be a member of the ‘ground’;
+but no other evidence, as to which set—favourable or
+unfavourable—the proposition belongs, enters into con-
+sideration. It is evident that, for the ultimate ground,
+the phrase ‘cases of equal probability’ must be explicable
+without reference to any notion of probability. The
+principle of such an explanation is easily found by ref-
+erence to the six faces of dice. A die is a given fact;
+and its faces do not differ, qua faces, in any circumstance
+relative to their fall with one face upwards or another
+face upwards. Also beyond this given fact, there is igno-
+rance. Thus again we are driven to an ultimate fact:
+there must be an ultimate species, and the specific char-
+acter must be irrelevant to the ‘favourableness’ or
+‘unfavourableness’ of the members of the species in their
+capacity of cases. All this must be given in direct knowl-
+edge without any appeal to probability. Also there must
+be equally direct knowledge of the proportion of favour-
+able or unfavourable cases within the species—at least
+within the limits of precision or vagueness presupposed
+‘in the conclusion.
+Thirdly, it is another requisite for a ‘ground’ that the
+number of instances which it includes be finite. The
+whole theory of the ratios of cardinal numbers, on which

@@ -1,0 +1,40 @@
+466
+PROCESS AND REALITY
+points. If the set comprise more than two points, the
+geometrical element is called 'fat? 'Straight' segments
+are also included under the designation 'flat geometrical
+elements.'
+If a set of points define a flat geometrical element, as
+in the enunciation of Assumption 2, it may happen that
+the same geometrical element is defined by some sub-set
+of those points. Hence we have the following defi-
+nition:
+Definition 4. A set of points, defining a flat geometri-
+cal element, is said to be in its lowest terms when it con-
+tains no sub-set defining the same flat geometrical
+element.
+Assumption 3. No two sets of a finite number of
+points, both in their lowest terms, define the same flat
+geometrical element.
+Definition 5. The locus of points incident in a 'straight
+segment' is called the 'straight line' between the end-
+points of the segment.
+Definition 6. The locus of points incident in a flat
+geometrical element is called the 'content' of that ele-
+ment. It is also called a 'flat locus.'
+Assumption 4. If any sub-set of points lie in a flat
+locus, that sub-set also defines a flat locus contained
+within the given locus.
+Definition 6. A complete straight line is a locus of
+points such that, (i) the straight line joining any two
+members of the locus lies wholly within the locus, (ii)
+every sub-set in the locus, which is in its lowest terms,
+consists of a pair of points, (iii) no points can be added
+to the locus without loss of one, or both, of the charac-
+teristics (i) and (ii).
+Definition 7. A triangle is the flat locus defined by
+three points which are not collinear. The three points
+are the angular points of the triangle.
+Definition 8. A plane is a locus of non-collinear points
+such that, (i) the triangle defined by any three non-col-
+linear members of the locus lies wholly within the locus,

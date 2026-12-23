@@ -1,0 +1,40 @@
+0.3557 0.0465 0.5704 0.0625	FLAT LOCI
+0.8128 0.0434 0.8593 0.0598	463
+0.0992 0.0765 0.8569 0.0979	The characteristics of an ovate class will be divided
+0.0670 0.0988 0.8568 0.1207	into two groups: (a) the group of non-abstractive condi-
+0.0669 0.1205 0.7830 0.1441	tions, and (b) the group of abstractive conditions.
+0.1016 0.1410 0.7667 0.1642	Definition 1. A class of regions is called 'ovate,
+0.7574 0.1407 0.8546 0.1602	' when
+0.0670 0.1642 0.8568 0.1860	it satisfies the conditions belonging to the two following
+0.0670 0.1890 0.3580 0.2094	groups, (a) and (b):
+0.2379 0.2267 0.6836 0.2471	(a) The Non-Abstractive Group
+0.0993 0.2544 0.8568 0.2762	(i) Any two overlapping regions of the ovate class
+0.0670 0.2776 0.8568 0.2980	have a unique intersect which also belongs to that ovate
+0.0670 0.2994 0.1409 0.3183	class.
+0.0993 0.3211 0.8568 0.3431	(ii) Any region, not a member of the ovate class, over-
+0.0647 0.3401 0.8568 0.3634	laps some members of that class with 'multiple intersec-
+0.0670 0.3632 0.5935 0.3853	tion' (cf. Def. 6 of previous chapter).
+0.0993 0.3866 0.8568 0.4070	(ili) Any member of the ovate class overlaps some
+0.0647 0.4070 0.7991 0.4288	regions, not of that class, with multiple intersection.
+0.0993 0.4288 0.8568 0.4506	(iv) Any pair of members of the ovate class, which are
+0.0670 0.4491 0.8568 0.4739	externally connected, have their surfaces touching either
+0.0647 0.4709 0.8568 0.4956	in a 'complete locus' of points (cf. Ch. III, Def. 23 and
+0.0670 0.4927 0.4827 0.5160	Ass. 33), or in a single point.
+0.0993 0.5160 0.8591 0.5378	(v) Any region, not belonging to the ovate class, is
+0.0668 0.5361 0.8569 0.5588	externally connected with some member of that class so
+0.0670 0.5595 0.8568 0.5799	that their surfaces touch in a set of points which does
+0.0670 0.5799 0.4527 0.6017	not form a 'complete locus?
+0.0993 0.6017 0.8591 0.6235	(vi) Any member of the ovate class is externally con-
+0.0667 0.6200 0.8570 0.6475	nected with some region not of that class so that their
+0.0670 0.6453 0.8568 0.6672	surfaces touch in a set of points which does not form a
+0.0647 0.6672 0.2979 0.6890	'complete locus.'
+0.0993 0.6890 0.8568 0.7108	(vii) Any finite number of regions are jointly included
+0.0667 0.7093 0.5615 0.7312	in some member of the ovate class.
+0.1016 0.7325 0.8568 0.7558	(viii) If A and B be members of the ovate class, and
+0.0670 0.7544 0.8545 0.7762	A include B, then there are members of the class which
+0.0670 0.7746 0.5058 0.7936	include B and are included in A
+0.0993 0.7980 0.8568 0.8184	(ix) There are dissections (cf. Def. 4 of the previous
+0.0670 0.8197 0.8591 0.8401	chapter) of every member of the ovate class, which con-
+0.0670 0.8415 0.8545 0.8619	sist wholly of members of that class; and there are dis-
+0.0670 0.8619 0.8568 0.8837	sections consisting wholly or partly of members not
+0.0693 0.8852 0.3949 0.9057	belonging to that class.

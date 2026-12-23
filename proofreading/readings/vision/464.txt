@@ -1,0 +1,26 @@
+450
+PROCESS AND REALITY
+DIAGRAMS I
+(iv)
+B
+(V)
+(vi)
+B
+B
+Such diagrams are apt to be misleading: for one reason,
+because they introduce features as obvious, which it is
+our business to define in terms of our fundamental notion
+of 'connection'; for another reason, because they intro-
+duce features which are special to the two-dimensional,
+spatial extensiveness of a sheet of paper.
+Inthe three diagrams of Set II, the areas, A and B,
+are not connected; but they are 'mediately' connected by
+the area C.
+SECTION II
+Definition 1. Two regions are 'mediately' connected
+when they are both connected with a third region.
+Assumption 1. Connection and mediate connection are
+both of them symmetrical relations; that is to say, it
+region A is connected, or mediately connected, with region
+B, then region B is connected, ormediately connected,
+with region A.

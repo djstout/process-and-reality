@@ -1,0 +1,39 @@
+O04 PROCESS(‘AND REALITY
+well known to mathematicians. There are many such sets
+which respectively constitute alternative geometrical the-
+ories. Also given one set of axioms constituting a definite
+geometrical theory, different sets of axioms can easily be
+obtained which are equivalent to each other in the sense
+that all the other sets can be deduced from any one of
+them. All such equivalent sets produce the same geo-
+metrical theory. Equivalent sets have their importance,
+but not for the present investigation. We can therefore
+neglect them, and different sets of axioms will mean sets
+of axioms which constitute incompatible geometrical
+theories.
+There are many such sets, with a great variety of
+peculiar properties. There are, however, three such sets
+which combine a peculiar simplicity with a very general
+conformation to the observed facts. These sets give the
+non-metrical properties of the three geometrical theories
+respectively known to mathematicians as the theory of
+Elliptic Geometry, of Euclidean Geometry, and of Hyper-
+bolic Geometry. It will serve no purpose to give the
+three sets of axioms. But it is very easy to explain the
+main point of difference between the theories, without
+being led too far from the philosophical discussion.
+In the first place, a definition of a ‘plane’ can be given
+which is common to all the three theories. The definition
+already given in Chapter III of this Part will suffice.
+But an alternative definition can be stated thus: If A,
+B, C be any three non-collinear points, and AB, BC, CA
+denote the three complete straight lines containing re-
+spectively, A and B, B and C, C and A, then the straight
+lines which respectively intersect both members of any
+pair of these three lines, not both lines at one of the
+corners A or B or C, pass through all the points constitut-
+ing one plane, and all their incident points are incident
+in the plane.
+Thus a plane is defined to be the locus of all the points
+incident in at least one of such a group of straight lines.
+The axioms are such that this definition is equivalent to

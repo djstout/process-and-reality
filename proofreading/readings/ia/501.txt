@@ -1,0 +1,39 @@
+STRAINS 487
+actual occasion Q, belonging to M’s causal future, is in
+the converse relation to M, compared to P’s relation. For
+the causal future is composed of those actual occasions
+which will have M in their respective causal parts. Actual
+occasions, R and S which are contemporary with M, are
+those actual occasions which lie neither in M’s causal
+past, nor in M’s causal future. The peculiarity of the
+locus of contemporaries of M is that any two of its mem-
+bers, such as R and S, need not be contemporaries of each
+other. They may be mutually contemporaries, but not
+necessarily. It is evident from the form of the definition
+of ‘contemporary,’ that if R be contemporary with M,
+then M is contemporary with R. This peculiarity of the
+locus of M’s contemporaries—that R and S may be both
+contemporaries of M, but not contemporaries of each
+other—points to another set of loci. A ‘duration’ is a
+locus of actual occasions, such that (a) any two members
+of the locus are contemporaries, and (8) that any actual
+occasion, not belonging to the duration, is in the causal
+past or eel future of some members of the duration.
+A duration is a complete locus of actual occasions in
+‘unison of becoming,’ or in ‘concrescent unison.’ It is
+the old-fashioned ‘present state of the world.’ In refer-
+ence to a given duration, D, the actual world is divided
+into three mutually exclusive loci. One of these loci is
+the duration D itself. Another of these loci is composed
+of actual occasions which lie in the past of some members
+of D: this locus is the ‘past of the duration D.’ The re-
+maining locus is composed of actual occasions which lie
+in the future of some members of D: this locus is the
+‘future of the duration D.’
+By its definition, a duration which contains an occasion
+M, must lie within the locus of the contemporaries of M.
+According to the classical pre-relativistic notions of time,
+there would be only one duration including M, and it
+would contain all M’s contemporaries. According to
+modern relativistic views we must admit that there are
+many durations including M—=in fact, an infinite

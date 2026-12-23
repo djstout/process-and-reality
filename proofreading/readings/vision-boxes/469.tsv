@@ -1,0 +1,41 @@
+0.1894 0.0494 0.7044 0.0669	EXTENSIVE CONNECTION
+0.7968 0.0480 0.8453 0.0640	455
+0.0530 0.0809 0.8431 0.1057	abstractive set ß, when every member of the set a includes
+0.0529 0.1031 0.4322 0.1252	some members of the set 3.
+0.0855 0.1264 0.8430 0.1439	It is to be noticed that each abstractive set is to be
+0.0554 0.1468 0.8430 0.1701	conceived with its members in serial order, determined
+0.0552 0.1667 0.8431 0.1912	by the relation of inclusion. The series starts with a
+0.0531 0.1903 0.8430 0.2137	region of any size, and converges indefinitely towards
+0.0554 0.2137 0.8453 0.2355	smaller and smaller regions, without any limiting region.
+0.0577 0.2340 0.8430 0.2573	When the set a covers the set ß, each member of
+0.0554 0.2572 0.8453 0.2776	a includes all the members of the convergent tail of ß.
+0.0550 0.2730 0.8456 0.3035	provided that we start far enough down in the serial
+0.0554 0.2993 0.8430 0.3227	arrangement of the set ß. It will be found that, though
+0.0554 0.3211 0.8453 0.3416	an abstractive set must start with some region at its big
+0.0577 0.3415 0.8453 0.3663	end, these initial large-sized regions never enter into
+0.0554 0.3648 0.8476 0.3853	our reasoning. Attention is always fixed on what rela-
+0.0577 0.3866 0.8453 0.4084	tions occur when we have proceeded far enough down
+0.0554 0.4070 0.8453 0.4288	the series. The only relations which are interesting are
+0.0554 0.4301 0.5427 0.4535	those which, if they commence
+0.5497 0.4301 0.8476 0.4535	anywhere, continue
+0.0553 0.4482 0.7368 0.4728	throughout the remainder of the infinite series.
+0.0901 0.4738 0.8476 0.4927	Definition 12. Two abstractive sets are said to be
+0.0553 0.4938 0.6699 0.5160	'equivalent' when each set covers the other.
+0.0901 0.5174 0.8476 0.5392	Thus if a and 3 be the two equivalent abstractive sets,
+0.0577 0.5407 0.8499 0.5612	and A1 be any member of a, there is some member of ß,
+0.0600 0.5595 0.8476 0.5829	Bı say, which is included in A1, also there is some mem-
+0.0577 0.5828 0.8476 0.6047	ber of a, Az say, which is included in B1; also there is
+0.0577 0.6047 0.8476 0.6265	some member of ß, Bz say,which is included in Az, and
+0.0577 0.6250 0.8476 0.6455	so on indefinitely. Two equivalent abstractive sets are
+0.0577 0.6468 0.8476 0.6701	equivalent in respect to their convergence. But, in so
+0.0577 0.6672 0.8476 0.6920	far as the two sets are diverse, there will be relationships
+0.0577 0.6903 0.8476 0.7108	and characteristics in respect to which those sets are not
+0.0576 0.7103 0.8500 0.7344	equivalent, in a more general sense of the term 'equiva-
+0.0577 0.7325 0.8476 0.7558	lence.' The connection of this special sense of 'equiva-
+0.0577 0.7544 0.8476 0.7762	lence' to physical properties is explained more particu-
+0.0577 0.7746 0.6928 0.7980	larly in Chapter IV of the Concept of Nature.
+0.0924 0.7980 0.8476 0.8184	Assumption 21. An abstractive set is equivalent to
+0.0575 0.8183 0.8477 0.8441	itself. This assumption is merely a convenient arrange-
+0.0576 0.8405 0.8477 0.8637	ment of nomenclature. An abstractive set obviously sat-
+0.0598 0.8614 0.7739 0.8845	isfies the conditions for such reflexive equivalence.
+0.0924 0.8852 0.8476 0.9070	Definition 13. A geometrical element is a complete

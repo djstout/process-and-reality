@@ -1,0 +1,40 @@
+0.3557 0.0465 0.5704 0.0625	FLAT LOCI
+0.8152 0.0451 0.8614 0.0610	467
+0.0714 0.0764 0.8593 0.1009	(il) any finite number of points in the locus lie in some
+0.0693 0.1003 0.8614 0.1221	triangle wholly contained in the locus, (iii) no set of
+0.0693 0.1206 0.8591 0.1455	points can be added to the locus without loss of one, or
+0.0716 0.1438 0.6536 0.1672	both, of the characteristics (i) and (ii).
+0.1016 0.1642 0.8591 0.1860	Definition 9. A tetrahedron is the flat locus defined by
+0.0693 0.1875 0.8591 0.2078	four points which are not coplanar. The four points are
+0.0693 0.2093 0.5935 0.2282	called the corners of the tetrahedron.
+0.1039 0.2311 0.8614 0.2515	Definition 10. A three-dimensional flat space is a locus
+0.0716 0.2529 0.8591 0.2747	of non-coplanar points such that, (i) the tetrahedron
+0.0693 0.2718 0.8614 0.2951	defined by any four non-coplanar points of the locus lies
+0.0716 0.2965 0.8591 0.3184	wholly within the locus, (ii) any finite number of points
+0.0693 0.3167 0.8614 0.3372	in the locus lie in some tetrahedron wholly contained in
+0.0693 0.3387 0.8614 0.3619	the locus, (iii) no set of points can be added to the locus
+0.0715 0.3604 0.8615 0.3859	without the loss of one, or both, of the characteristics
+0.0714 0.3829 0.2450 0.4035	(i) and (11).
+0.1016 0.4040 0.8591 0.4259	Any further development of definitions and propo-
+0.0693 0.4244 0.8591 0.4434	sitions will lead to mathematical details irrelevant
+0.0693 0.4477 0.8591 0.4695	to our immediate purposes. It suffices to have
+0.0714 0.4674 0.8615 0.4932	proved that characteristic properties of straight lines,
+0.0716 0.4913 0.8614 0.5131	planes, and three-dimensional flat spaces are discover-
+0.0715 0.5113 0.8593 0.5341	able in the extensive continuum without any recourse
+0.0716 0.5348 0.8614 0.5552	to measurement. The systematic character of a con-
+0.0716 0.5566 0.8614 0.5786	tinuum depends on its possession of one or more ovate
+0.0690 0.5724 0.8617 0.6019	classes. Here, the particular case of a 'dimensional'
+0.0714 0.5978 0.5269 0.6207	ovate class has been considered.
+0.3832 0.6377 0.5590 0.6603	SECTION IV
+0.1014 0.6595 0.8617 0.6869	The importance of the notion of 'external connection'
+0.0716 0.6875 0.4573 0.7064	requires further discussion.
+0.1039 0.7077 0.8614 0.7297	First, there is a purely geometrical question to be
+0.0716 0.7311 0.1617 0.7485	noted.
+0.1892 0.7269 0.8617 0.7509	The theory of the external connection of oval
+0.0716 0.7500 0.8614 0.7719	regions throws light on the Euclidean concept of 'even-
+0.0716 0.7718 0.8614 0.7936	ness.' A pair of ovals (cf. Sect. III) can only be exter-
+0.0716 0.7936 0.8637 0.8154	nally connected in a 'complete locus,' or in a single point.
+0.0762 0.8154 0.8591 0.8372	We now consider that species of 'complete loci' which
+0.0739 0.8387 0.8614 0.8590	can be the points common to the surfaces of a pair of
+0.0739 0.8605 0.8614 0.8794	ovals externally connected. We exclude the case of one-
+0.0739 0.8808 0.8614 0.9027	point contact. The species seems to have what the

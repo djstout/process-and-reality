@@ -1,0 +1,39 @@
+452 PROCESS AND REALITY
+This assumption is merely a convenient arrangement
+of nomenclature.
+Definition 2. Region A is said to ‘include’ region B
+when every region connected with B is also connected
+with A. As an alternative nomenclature, region B will
+be said to be ‘part’ of region A.
+This definition of ‘inclusion’ is due to Professor de
+Laguna; it constitutes an important addition to the
+theory of extension. In such investigations, as the pres-
+ent one, the definitions are the really vital portion of
+the subject.
+Assumption 5. When one region includes another, the
+two regions are connected.
+Assumption 6. The relation of inclusion is transitive.
+Assumption 7. A region does not include itself.
+Assumption 8. The relation of inclusion is asymmetri-
+eal; that is to say, if A includes B, then B does not
+include A.
+Assumption 9. Every region includes other regions;
+and a pair of regions thus included in one region are not
+necessarily connected with each other. Such pairs can
+always be found, included in any given region.
+Defintion 3. Two regions are said to ‘overlap,’ when
+there is a third region which they both include.
+Assumption 10. The relation of overlapping is sym-
+metrical. }
+Assumption 11. If one region includes another region,
+the two regions overlap.
+Assumption 12. Two regions which overlap are con-
+nected.
+Defintion 4. A ‘dissection’ of any given region A, is a
+set of regions, which is such that (1) all its members are
+included in A, (ii) no two of its members overlap, (111)
+any region included in A, but not a member of the set,
+either is included in one member of the set, or overlaps
+more than one member of the set.
+Assumption 15. There are many dissections of any
+given region.

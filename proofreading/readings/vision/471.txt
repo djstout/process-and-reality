@@ -1,0 +1,40 @@
+EXTENSIVE CONNECTION
+457
+Definition 16.1. The members of a geometrical element
+are said to be 'prime' in reference to assigned conditions,
+when (1) every member of that geometrical element sat-
+isfied those conditions; (ii) if any abstractive set satisfies
+those conditions, every member of its associated geometri-
+cal element satisfies them; (iii) there is no geometrical
+element, with members satisfying those conditions, which
+is also incident in the given geometrical element.
+The term 'prime' will also be applied to a geometrical
+element, when its members are 'prime' in the sense
+defined above.
+It is obvious that a point is, in a sense, an 'absolute'
+prime. This is, in fact, the sense in which the definitions
+of a point, given here, conforms to Euclid's definition.
+Definition 17. An abstractive set which is a member
+of a point will be called 'punctual?
+Definition 18. A geometrical element is called a 'seg-
+ment between two points P and Q, when its members are
+prime in reference to the condition that the points P and
+Q are incident in it.
+Definition 19. When a geometrical element is a seg-
+ment between two points, those points are called the 'end-
+points' of the segment.
+Definition 20. An abstractive set which is a member
+of a segment is called 'segmental'
+Assumption 27. There are many diverse segments with
+the same end-points: but a segment has only one pair of
+end-points.
+This assumption illustrates the fact that there can
+be many geometrical elements which are prime in
+reference to some given conditions. There are, how-
+ever, conditions such that there is only one geometrical
+element prime to any one of them. For example, the set
+of points incident in one geometrical element uniquely
+defines that geometrical element. Also another instance
+of uniqueness is to be found in the theory of 'flat' geo-
+metrical elements, to be considered in the next chapter.
+A particular instance of such 'flat' elements is afforded

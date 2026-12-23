@@ -1,0 +1,40 @@
+EXTENSIVE CONNECTION
+453
+Assumption 16. A dissection of a region is not a dissec-
+tion of any other region.
+Definition 5. A region is called an 'intersect' of two
+overlapping regions, A and B, when (i) either it is in-
+cluded in both A and B, or it is one of the two regions
+and is included in the other, and (ii) no region, also in-
+cluded in both A and B, can overlap it without being
+included in it.
+Definition 6. 1. If there be one, and only one, inter-
+sect of two regions, A and B, those regions are said to
+overlap with 'unique intersection'; if there be more than
+one intersect, they are said to overlap with 'multiple
+intersection'
+Assumption 17. Any region included in both of two
+overlapping regions, and not itself an intersect, is included
+in one, and only one, intersect.
+Assumption 18. If A includes B, then B is the sole
+intersect of A and B.
+Assumption 19. An intersect of two regions, which is
+not one of the two regions, is included in both regions.
+Assumption 20. Each pair of overlapping regions has
+at least one intersect.
+Definition 7. Two regions are 'externally' connected
+when (1) they are connected, and (ii) they do not over-
+lap. The possibility of this definition is another of the
+advantages gained from the adoption of Professor de
+'extensive connection,' over my
+Irigina s taarins poont, extensive connle tion extensie
+part' External connection is illustrated by diagrams (v)
+and (vi) in Set I of the diagrams. So far, we have not
+discriminated between the two cases illustrated respec-
+tively by these two diagrams. The notion of external
+connection is a long step towards the elaboration of the
+notion of a 'surface,' which has not yet been touched
+upon.
+Definition 8. A region B is 'tangentially' included in a
+region A, when (i) B is included in A, and (ii) there are
+1 Cf. my Principles of Natural Knowledge, and Concept of Nature.

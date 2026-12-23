@@ -1,0 +1,39 @@
+296 4 PROCESS AND) REALITY
+it does necessitate the realization of some instance.
+Thus the instances each involve the general principle,
+but the general principle only involves at least one
+instance. In general, the instances of a general principle
+are mutually exclusive, so that the realization of one
+instance involves the exclusion of the other instances.
+Y For example, colour is a general principle and colours are
+the instances. So if all sensible bodies exhibit the general
+principle, which is colour, each body exhibits some defi-
+nite colour. Also each body exhibiting a definite colour
+is thereby ‘coloured.’
+A nexus exhibits an ‘indicative system’ of dual rela-
+tions among its members, when (i) one, and only one,
+relation of the system relates each pair of its members;
+and (ii) these relations are instances of a general prin-
+ciple; and (iii) the relation (in the system) between
+any member A and any other member B does not also
+relate A and a member of the nexus other than B; and
+(iv) the relations (in the system) between A and B and
+between A and C suffice to define the relation (in the
+system) between B and C, where A, B, and C are any
+three members of the nexus.
+Thus if A and X be any two members of the nexus,
+and if X has knowledge of A’s systematic relation to it
+and also of A’s systematic relations to B, C, and D, where
+B,C, and D are members of the nexus, then X has knowl-
+edge of its own systematic relations to B, C, and D, and
+of the mutual systematic relations between B, C, and D.
+Such a nexus admits of the precise indication of its mem-
+bers from the standpoint of any one of them. The rela-
+tive ‘where’ presupposes a nexus exhibiting an indicative |
+system. More complex types of indicative systems can
+be defined; but the simplest type suffices to illustrate the
+principle involved. We have been defining Aristotle’s
+category of ‘position.’ It will be noticed that in a nexus
+with an indicative system of relations, the subjective
+aspect of experience can be eliminated from propositions
+involved. For a knowledge of B and C and D as from A

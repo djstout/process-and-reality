@@ -1,0 +1,39 @@
+FLAT LOCI 465
+It is indifferent to the argument whether or no there
+be an alternative ovate class. If there be, the derivative
+entities defined in reference to this alternative class are
+entirely different to those defined in reference to q. It
+is sufficient for us, that one such class interests us by the
+importance of its physical relations.
+Assumption 2. If two abstractive sets are prime in ref-
+erence to the same twofold condition, (a) of covering a
+given group of points, and (b) of being equivalent to —
+some ovate abstractive set, then they are equivalent.
+By reason of the importance of this proposition a proof
+is given.
+Proof. The two abstractive sets are either equivalent
+to the same ovate abstractive set, or to different ovate
+abstractive sets. In the former alternative, the required
+conclusion is obvious. In the latter alternative, let u
+and vy be the two different ovate abstractive sets. Each
+of these sets, 4 and v, satisfies the twofold condition. We
+have to prove that they are equivalent to each other. Let
+M and N be any regions belonging to p and y respectively.
+Then since the convergent portions of the abstractive sets
+belonging to the various points of the given group must
+ultimately consist of regions all lying in M and all lying in
+N, it follows that M and N intersect. But, being oval, M
+and N have only one intersect, and all the points in ques-
+tion must be situated in it. Also this intersect is oval.
+Hence, by selecting such intersects, a third abstractive
+set can be found which satisfies the twofold condition
+and is covered both by w and by y. But since y and y are
+prime in reference to this condition, they are both of them
+equivalent to this third abstractive class. Hence they
+are equivalent to each other. Q.E.D.
+Corollary. It follows that all abstractive sets,
+prime with respect to the same twofold condition of this
+type, belong to one geometrical element.
+Definition 3. The single geometrical element defined,
+as in the enunciation of Assumption 2, by a set of two
+points is called a ‘straight’ segment between those end-

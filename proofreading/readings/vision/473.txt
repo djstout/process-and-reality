@@ -1,0 +1,37 @@
+EXTENSIVE CONNECTION
+459
+points, the locus is called a 'linear stretch' between those
+end-points.
+Assumption 29. There is a one-to-one correlation be-
+tween volumes and regions, between surfaces and regions,
+and between linear stretches and segments, and between
+any geometrical element and the locus of points incident
+in it.
+Assumption 30. If two points lie in a given volume,
+there are linear stretches joining those two points, whose
+points all lie in that volume.
+Assumption 31. If two points lie in a given surface,
+there are linear stretches joining those two points, whose
+points all lie in that surface.
+Assumption 32. If two points lie in a given linear
+stretch, there is one, and only one, linear stretch with
+those points as end-points, whose points lie wholly in
+the given linear stretch.
+It should be noted that the terms 'volume' and 'sur-
+face' are not meant to imply that volumes are three-
+dimensional, or that surfaces are two-dimensional. In
+the application of this theory of extension to the existing
+physical world of our epoch, volumes are four-dimen-
+sional, and surfaces are three-dimensional. But linear
+stretches are one-dimensional. A sufficient number of
+assumptions, some provable and some axiomatic, have
+now been stated; so as to make clear the sort of develop-
+ment of the theory required for this stage of the defini-
+tions. In particular, the notion of the order of points in
+a linear stretch can now be elaborated from the definition
+of the notion of 'between? But such investigations will
+lead us too far into the mathematical principles of
+geometry.
+Assumption 33. A 'complete locus,' as defined in Defi-
+nition 23, consists of an infinite number of points.
+[в: p. 547 - "Comignda" ]

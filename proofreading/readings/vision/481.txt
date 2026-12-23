@@ -1,0 +1,40 @@
+FLAT LOCI
+467
+(il) any finite number of points in the locus lie in some
+triangle wholly contained in the locus, (iii) no set of
+points can be added to the locus without loss of one, or
+both, of the characteristics (i) and (ii).
+Definition 9. A tetrahedron is the flat locus defined by
+four points which are not coplanar. The four points are
+called the corners of the tetrahedron.
+Definition 10. A three-dimensional flat space is a locus
+of non-coplanar points such that, (i) the tetrahedron
+defined by any four non-coplanar points of the locus lies
+wholly within the locus, (ii) any finite number of points
+in the locus lie in some tetrahedron wholly contained in
+the locus, (iii) no set of points can be added to the locus
+without the loss of one, or both, of the characteristics
+(i) and (11).
+Any further development of definitions and propo-
+sitions will lead to mathematical details irrelevant
+to our immediate purposes. It suffices to have
+proved that characteristic properties of straight lines,
+planes, and three-dimensional flat spaces are discover-
+able in the extensive continuum without any recourse
+to measurement. The systematic character of a con-
+tinuum depends on its possession of one or more ovate
+classes. Here, the particular case of a 'dimensional'
+ovate class has been considered.
+SECTION IV
+The importance of the notion of 'external connection'
+requires further discussion.
+First, there is a purely geometrical question to be
+noted.
+The theory of the external connection of oval
+regions throws light on the Euclidean concept of 'even-
+ness.' A pair of ovals (cf. Sect. III) can only be exter-
+nally connected in a 'complete locus,' or in a single point.
+We now consider that species of 'complete loci' which
+can be the points common to the surfaces of a pair of
+ovals externally connected. We exclude the case of one-
+point contact. The species seems to have what the

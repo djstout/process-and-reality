@@ -1,0 +1,40 @@
+0.1917 0.0421 0.7044 0.0596	EXTENSIVE CONNECTION
+0.7991 0.0407 0.8476 0.0581	457
+0.0878 0.0756 0.8453 0.0974	Definition 16.1. The members of a geometrical element
+0.0554 0.0973 0.8453 0.1177	are said to be 'prime' in reference to assigned conditions,
+0.0552 0.1179 0.8432 0.1421	when (1) every member of that geometrical element sat-
+0.0554 0.1395 0.8453 0.1613	isfied those conditions; (ii) if any abstractive set satisfies
+0.0577 0.1628 0.8453 0.1846	those conditions, every member of its associated geometri-
+0.0554 0.1846 0.8453 0.2050	cal element satisfies them; (iii) there is no geometrical
+0.0554 0.2064 0.8430 0.2297	element, with members satisfying those conditions, which
+0.0554 0.2281 0.7436 0.2485	is also incident in the given geometrical element.
+0.0901 0.2485 0.8476 0.2719	The term 'prime' will also be applied to a geometrical
+0.0574 0.2676 0.8455 0.2959	element, when its members are 'prime' in the sense
+0.0577 0.2950 0.2610 0.3125	defined above.
+0.0876 0.3133 0.8478 0.3413	It is obvious that a point is, in a sense, an 'absolute'
+0.0577 0.3358 0.8476 0.3605	prime. This is, in fact, the sense in which the definitions
+0.0575 0.3552 0.8177 0.3824	of a point, given here, conforms to Euclid's definition.
+0.0922 0.3770 0.8477 0.4015	Definition 17. An abstractive set which is a member
+0.0577 0.3997 0.5612 0.4231	of a point will be called 'punctual?
+0.0901 0.4214 0.8476 0.4448	Definition 18. A geometrical element is called a 'seg-
+0.0552 0.4384 0.8480 0.4713	ment between two points P and Q, when its members are
+0.0577 0.4666 0.8476 0.4884	prime in reference to the condition that the points P and
+0.0577 0.4898 0.3441 0.5087	Q are incident in it.
+0.0901 0.5101 0.8499 0.5305	Definition 19. When a geometrical element is a seg-
+0.0553 0.5302 0.8478 0.5559	ment between two points, those points are called the 'end-
+0.0577 0.5522 0.3834 0.5742	points' of the segment.
+0.0924 0.5756 0.8476 0.5960	Definition 20. An abstractive set which is a member
+0.0577 0.5973 0.5450 0.6177	of a segment is called 'segmental'
+0.0901 0.6191 0.8476 0.6395	Assumption 27. There are many diverse segments with
+0.0577 0.6410 0.8499 0.6613	the same end-points: but a segment has only one pair of
+0.0577 0.6613 0.2125 0.6831	end-points.
+0.0901 0.6846 0.8476 0.7050	This assumption illustrates the fact that there can
+0.0577 0.7049 0.8476 0.7268	be many geometrical elements which are prime in
+0.0554 0.7281 0.8499 0.7500	reference to some given conditions. There are, how-
+0.0599 0.7477 0.8500 0.7720	ever, conditions such that there is only one geometrical
+0.0576 0.7714 0.8500 0.7954	element prime to any one of them. For example, the set
+0.0600 0.7922 0.8499 0.8140	of points incident in one geometrical element uniquely
+0.0577 0.8154 0.8499 0.8358	defines that geometrical element. Also another instance
+0.0600 0.8358 0.8499 0.8576	of uniqueness is to be found in the theory of 'flat' geo-
+0.0577 0.8575 0.8522 0.8794	metrical elements, to be considered in the next chapter.
+0.0599 0.8755 0.8500 0.9014	A particular instance of such 'flat' elements is afforded

@@ -1,0 +1,40 @@
+MEASUREMENT
+507
+theory possible, since the so-called 'infinitesimal' distance
+depends on the actual entities throughout the environ-
+ment. The only way of expressing such so-called distance
+is to make use of the presupposed geometrical measure-
+ments. The mistake arises because, unconsciously, the
+minds of physicists are infected by a presupposition
+which comes down from Aristotle through Kant. Aristotle
+placed 'quantity' among his categories, and did not dis-
+tinguish between extensive quantity and intensive quan-
+tity. Kant made this distinction, but considered both of
+them as categoreal notions. It follows from Cayley's
+and von Staudt's work (cf. loc. cit.) that extensive quan-
+tity is a construct. The current physical theory presup-
+poses a comparison of so-called lengths among segments
+without any theory as to the basis on which this com-
+parison is to be made, and in ignoration of the fact that
+all exact observation belongs to the mode of presenta-
+tional immediacy. Further, the fact is neglected that
+there are no infinitesimals, and that a comparison of
+finite segments is thus required. For this reason, it would
+be better—so far as explanation is concerned—to abandon
+the term 'distance' for this integral, and to call it by
+some such name as 'impetus,' suggestive of its physical
+import.*
+It is to be noted, however, that the conclusions of this
+discussion involve no objection to the modern treatment
+of ultimate physical laws in the guise of a problem in dif-
+ferential geometry. The integral impetus is an extensive
+quantity, a 'length? The differential element of impetus
+is the differential element of systematic length weighted
+with the individual peculiarities of its relevant environ-
+ment. The whole theory of the physical field is the inter-
+weaving of the individual peculiarities of actual occasions
+upon the background of systematic geometry. This sys-
+tematic geometry expresses the most general 'substantial
+form' inherited throughout the vast cosmic society which
+" Cf. my book, The Principle of Relativity, University Press,
+Cambridge, 1922.

@@ -1,0 +1,29 @@
+CHAPTER III
+FLAT LOCI
+SECTION I
+Mopern physical science, with its dependence on the
+exact notions of mathematics, began with the foundation
+of Greek Geometry. The first definition of Euclid’s
+HKlements runs,
+“A point is that of which there is no part.”
+The second definition runs,
+“A line is breadthless length.”
+The fourth definition runs,
+“A straight line is any line which lies evenly with the
+points on itself.”
+These translations are taken from Huclhid In Greek,
+Book I, edited with notes by Sir Thomas L. Heath, the
+greatest living authority on Euclid’s Elements. Heath
+ascribes the second definition ‘to the Platonic school, if
+not to Plato himself.’ For the Greek phrase translated
+‘evenly’ Heath also suggests the alternatives ‘on a foot-
+ing of equality,’ ‘evenly placed,’ ‘without. bias.’
+Euclid’s first ‘postulate’ is (Heath’s translation):
+“Let the following be postulated: to draw a straight
+line from any point to any point.”
+Heath points out that this postulate was meant to
+imply, existence and uniqueness.
+As these statements occur in Greek science, a muddle
+arises between ‘forms’ and concrete physical things.
+Geometry starts with the purpose of investigating cer-
+460

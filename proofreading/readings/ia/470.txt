@@ -1,0 +1,39 @@
+-
+456 PROCESS AND REALITY
+group of abstractive sets equivalent to each other, and
+not equivalent to any abstractive set outside the group.
+Assumption 22. The relation of equivalence is transi-
+tive and symmetrical.
+Thus any two members of a geometrical element are
+equivalent to each other; and an abstractive set, not
+belonging to the geometrical element, is not equivalent
+to any member of that geometrical element. It is evident
+that each abstractive set belongs to one, and only one,
+geometrical element.
+Definition 14.. The geometrical element to which an
+abstractive set belongs, is called the geometrical element
+‘associated’ with that abstractive set. Thus a geometri-
+cal element is ‘associated’ with each of its members.
+Assumption 238. Any abstractive set which covers any
+member of a geometrical element, also covers every
+Assumption 24. An abstractive set which is covered by
+any member of a geometrical element, is also covered by
+every member of that element.
+Assumption 25. If a and b be two geometrical ele-
+ments, either every member of a covers every member of
+b, or no member of a covers any member of b.
+Definition 18. The geometrical element a is said to be
+‘incident’ in the geometrical element b, when every mem-
+ber of b covers every member of a, but a and b are not
+identical.
+Assumption 26. A geometrical element is not incident
+in itself.
+This assumption is merely a convenient arrangement
+of nomenclature.
+When the geometrical sctiGie a is incident in the
+geometrical element b, the members of a will be said to
+have a ‘sharper convergence’ than those of b.
+Definition 16. A geometrical element is called a ‘point,’
+when there is no geometrical element incident in it.
+This definition of a ‘point’ is to be compared with
+Euclid’s definition: ‘A point is without parts.’

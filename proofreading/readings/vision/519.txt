@@ -1,0 +1,43 @@
+MEASUREMENT
+505
+the definition in Chapter III. Also the axioms secure
+that any straight line passing through two points in a
+plane, itself is wholly incident in that plane. Also it
+follows from the definition of a plane that a line l and a
+point P, not incident in l, are coplanar.
+The distinction between the three geometrical theories
+can now be explained by the ald of such a triplet, a poınt
+P, a line l not passing through f, and the plane n in which
+P and l are both incident. Consider all the lines through
+P and incident in the plane n. Then in the Elliptic Geo-
+metrical Theory, all these lines intersect the line l; in the
+Euclidean Geometrical Theory, all these lines intersect
+the line l, with the exception of one and only one line
+the unique parallel to l through P; in the Hyperbolic
+Geometrical Theory the lines through P in the plane
+are divisible into two classes, one class consisting of the
+lines intersecting 1, the other class consisting of the lines
+not intersecting 1, and each class with an infinite number
+of members. Then it has been shown by Cayley and von
+Staudt * that the congruence of segments and the numeri-
+cal measures of the distances involved are definable. The
+simplest case is that of Euclidean Geometry. In that
+case the basic fact is that the opposite sides of parallelo-
+grams are equal. A further complication is required to
+define congruence between segments which are not paral-
+lel. But it would serve no purpose to enter into the
+detailed solutions of this mathematical problem.
+But the illustration afforded by the particular case of
+the congruence of the opposite sides of parallelograms,
+enables the general principle underlying the notion of
+congruence to be explained. Two segments are congru-
+ent when there is a certain analogy between their func-
+tions in a systematic pattern of straight lines, which
+includes both of them.
+The definition of this analogy is the definition of con-
+1 Cf. Cayley's Sixth Memoir On Quantics, Trans. R. S. 1859; Von
+Staudt's Geometrie
+der Lage, 1847; and
+Beiträge zur
+Geometrie
+der Lage, 1856.
