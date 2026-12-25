@@ -12,7 +12,8 @@
 
 <p align="center">
   <a href="https://github.com/djstout/process-and-reality/releases/latest/download/Process.and.Reality.epub"><b>Anamnesis Edition EPUB</b></a> ·
-  <a href="https://github.com/djstout/process-and-reality/releases/latest/download/Process.and.Reality.pdf"><b>Anamnesis Edition PDF</b></a><br>
+  <a href="https://github.com/djstout/process-and-reality/releases/latest/download/Process.and.Reality.pdf"><b>Anamnesis Edition PDF</b></a> ·
+  <a href="https://github.com/djstout/process-and-reality/releases/latest/download/Process.and.Reality.mobi"><b>Kindle MOBI</b></a><br>
   <a href="https://archive.org/download/processrealityes00whit_1/processrealityes00whit_1.pdf">Original book (PDF)</a> ·
   <a href="https://github.com/djstout/process-and-reality/releases">All releases</a>
 </p>
@@ -37,6 +38,7 @@ from a scan, so you can read it comfortably on a phone or e-reader, or print it.
 |---|---|
 | [**EPUB**](https://github.com/djstout/process-and-reality/releases/latest/download/Process.and.Reality.epub) | For a phone, tablet or e-reader: Apple Books, KOReader, Kobo, Moon+ Reader, ReadEra, Thorium and others. This is the edition at its best: the notes pop up, and every page number in the indexes is a link. |
 | [**PDF**](https://github.com/djstout/process-and-reality/releases/latest/download/Process.and.Reality.pdf) | For a computer, or for printing: 547 pages at 6 × 9 inches, with every link working. |
+| [**MOBI**](https://github.com/djstout/process-and-reality/releases/latest/download/Process.and.Reality.mobi) | For a Kindle: its web browser downloads this file straight to the Kindle (a Kindle's browser will not download an EPUB). It reads like the EPUB, with the same links and notes. |
 
 ### The original book
 
